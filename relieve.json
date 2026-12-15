@@ -1,0 +1,9 @@
+{
+ "oeste": -112,
+ "este": -50,
+ "sur": -28,
+ "norte": 6,
+ "ancho": 3800,
+ "alto": 2113,
+ "credito": "Relieve: Terrain Tiles (Mapzen, con datos de SRTM, GMTED2010 y ETOPO1). Límites y lagos: Natural Earth."
+}

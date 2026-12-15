@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0b3a4a">
+  <title>El tiempo en los destinos de VIPAC</title>
+  <link rel="icon" type="image/png" href="icono-vipac.png">
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="saltar" href="#panel">Ir a la lista de destinos</a>
+
+  <header class="barra">
+    <img class="barra-logo" src="logo-vipac.png" width="300" height="108" alt="VIPAC">
+    <p class="barra-titulo">Clima y operaciones</p>
+    <nav class="vistas" aria-label="Vistas">
+      <button type="button" class="vista" data-vista="mapa" aria-pressed="true">Mapa</button>
+      <button type="button" class="vista" data-vista="semana" aria-pressed="false">Semana</button>
+      <button type="button" class="vista" data-vista="itinerario" aria-pressed="false"><span class="largo">Revisar un viaje</span><span class="corto">Viaje</span></button>
+    </nav>
+    <p class="barra-hora" id="actualizado">Cargando datos…</p>
+    <button type="button" class="boton-resumen" id="resumen-boton">Compartir<span class="largo"> resumen</span></button>
+  </header>
+
+  <div class="escenario" id="escenario">
+    <div class="mapa" id="mapa" role="group" aria-label="Mapa del Perú con los destinos de VIPAC. Cada marcador tiene el color y la forma de su nivel; elige uno para ver su ficha.">
+      <canvas class="mapa-color" id="mapa-color" aria-hidden="true" hidden></canvas>
+      <canvas class="lluvia" id="lluvia" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="modos" id="modos" role="group" aria-labelledby="modos-titulo" hidden>
+      <span class="modos-titulo" id="modos-titulo">Ver en el mapa</span>
+      <button type="button" class="modo" data-modo="riesgo" aria-pressed="true">Riesgo</button>
+      <button type="button" class="modo" data-modo="lluvia" aria-pressed="false">Lluvia</button>
+      <button type="button" class="modo" data-modo="temperatura" aria-pressed="false">Temperatura</button>
+    </div>
+
+    <div class="columna">
+    <div class="titular">
+      <p class="franja-muestra" id="franja-muestra" hidden>Datos de muestra</p>
+      <div class="alerta" id="aviso-antiguo" role="alert" hidden></div>
+      <h1 class="frase" id="frase" aria-live="polite">El tiempo en los destinos de VIPAC</h1>
+      <div class="alerta" id="error" role="alert" hidden></div>
+      <div class="alerta alerta-suave" id="aviso-fuentes" hidden></div>
+    </div>
+    <div class="causas" id="causas"></div>
+
+    <div class="ops" id="operaciones" role="group" aria-label="Operaciones que pueden verse afectadas; toca una para filtrar"></div>
+
+    <div class="leyenda" id="leyenda" aria-live="polite" hidden></div>
+    </div>
+
+    <nav class="dias" id="dias-nav" aria-label="Elige el día" hidden>
+      <button type="button" class="reproducir" id="reproducir" aria-label="Recorrer los 7 días" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M8 5l11 7-11 7Z"/><path class="ico-pausa" d="M7 5h4v14H7ZM13 5h4v14h-4Z"/></svg></button>
+      <div class="dias-lista" id="dias"></div>
+    </nav>
+
+    <section class="tablero" id="semana" hidden></section>
+    <section class="tablero" id="itinerario" hidden></section>
+  </div>
+
+  <div class="hoja" id="hoja">
+    <section class="panel" id="panel" tabindex="-1"></section>
+
+    <details class="plegable" id="nino" hidden>
+      <summary><h2 id="nino-titulo"></h2></summary>
+      <p class="nino-fuente" id="nino-fuente"></p>
+      <ul id="nino-resumen"></ul>
+      <p><a id="nino-enlace" rel="noopener noreferrer" target="_blank">Leer el comunicado completo</a></p>
+    </details>
+
+  <details class="plegable" id="guia">
+    <summary><h2>Cómo leer la herramienta</h2></summary>
+  <section class="significado" aria-label="Colores, plazos y motivos">
+
+    <h3>Los colores</h3>
+    <p class="explica">Cada destino toma el color de su motivo más alto. El color siempre va con su palabra y su forma.</p>
+    <ul class="colores">
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-rojo" d="M11.1 4.6L4.6 11.1L-4.6 11.1L-11.1 4.6L-11.1 -4.6L-4.6 -11.1L4.6 -11.1L11.1 -4.6Z"/></svg>
+        <span><strong>Riesgo muy alto.</strong> Aviso rojo del SENAMHI en la zona del destino.</span></li>
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-naranja" d="M0 -13L11.3 6.5L-11.3 6.5Z"/></svg>
+        <span><strong>Riesgo alto.</strong> Aviso naranja; carretera o tren interrumpido cerca; puerto o aeropuerto cerrado; oleaje fuerte.</span></li>
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-amarillo" d="M0 -12L12 0L0 12L-12 0Z"/></svg>
+        <span><strong>Atención.</strong> Aviso amarillo; tránsito restringido cerca; oleaje; lluvia prevista igual o mayor que el límite fijado para ese destino; niebla o tormenta en su aeropuerto.</span></li>
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-verde" d="M-9 0A9 9 0 1 0 9 0A9 9 0 1 0 -9 0Z"/></svg>
+        <span><strong>Sin avisos importantes.</strong> Ninguno de los motivos anteriores toca al destino.</span></li>
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-gris" d="M-8 0A8 8 0 1 0 8 0A8 8 0 1 0 -8 0Z"/></svg>
+        <span><strong>Sin datos.</strong> No se pudo leer una fuente principal, o los datos tienen más de 20 horas. Si falta una fuente principal (avisos, vías o pronóstico), no se muestra verde.</span></li>
+      <li><svg class="forma-mini" viewBox="-16 -16 32 32" aria-hidden="true"><path class="forma forma-ninguno" d="M-5.4 0A5.4 5.4 0 1 0 5.4 0A5.4 5.4 0 1 0 -5.4 0Z"/></svg>
+        <span><strong>Sin color todavía.</strong> Del cuarto día en adelante aún pueden publicarse avisos; solo hay color si uno ya publicado llega a esa fecha o si la probabilidad de llegar al límite de lluvia del destino es de 50 % o más.</span></li>
+    </ul>
+
+    <h3>Los plazos</h3>
+    <ul class="plazos-guia">
+      <li><strong>Corto plazo:</strong> hasta 3 días.</li>
+      <li><strong>Medio plazo:</strong> del cuarto al séptimo día, con menos certeza y con avisos que todavía pueden publicarse.</li>
+    </ul>
+
+    <h3>Los motivos</h3>
+    <ul class="motivos-guia">
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M12 22a7 7 0 0 1 1-13.9A9 9 0 0 1 30 11a6 6 0 0 1 0 11Z"/><path d="M14 27l-2 5M21 27l-2 5M28 27l-2 5"/></svg>
+        <span><strong>Lluvia</strong> Aviso del SENAMHI por lluvia en la zona del destino. Cuenta con el color del aviso. En corto plazo cuenta la lluvia prevista; en medio plazo, una probabilidad de 50 % o más de llegar al límite del destino.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M5 14h20a4 4 0 1 0-4-4M5 21h27a4 4 0 1 1-4 4M5 28h14"/></svg>
+        <span><strong>Viento</strong> Aviso por viento fuerte. Cuenta con el color del aviso.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M20 6v28M8 13l24 14M8 27l24-14M16 8l4 4 4-4M16 32l4-4 4 4"/></svg>
+        <span><strong>Nieve o granizo</strong> Aviso por nevada o granizo, sobre todo en la sierra. Cuenta con el color del aviso.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M17 8a3 3 0 0 1 6 0v15a7 7 0 1 1-6 0Z"/><path d="M20 27v-6"/><path d="M29 10h6M29 16h4"/></svg>
+        <span><strong>Frío</strong> Aviso por descenso de temperatura, heladas o friaje. Cuenta con el color del aviso.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><circle cx="20" cy="20" r="6"/><path d="M20 5v5M20 30v5M5 20h5M30 20h5M9.4 9.4l3.5 3.5M27.1 27.1l3.5 3.5M9.4 30.6l3.5-3.5M27.1 12.9l3.5-3.5"/></svg>
+        <span><strong>Calor</strong> Aviso por calor de día. Cuenta un nivel menos que el aviso: un aviso rojo por calor se muestra como riesgo alto.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M26 7a12 12 0 1 0 8 19A10 10 0 0 1 26 7Z"/><path d="M10 33h10"/></svg>
+        <span><strong>Calor de noche</strong> Aviso por noches más calurosas. Se informa, pero no cambia el color.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M14 4L8 36M26 4l6 32M20 7v5M20 17v6M20 28v6"/></svg>
+        <span><strong>Carreteras y trenes</strong> Tramos a 30 km o menos, o en la vía de acceso. Los restringidos cuentan solo para hoy; los interrumpidos, también mañana y pasado, hasta que el MTC informe la reapertura.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M4 18c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4M4 26c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4M4 34c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4"/></svg>
+        <span><strong>Oleaje</strong> Aviso de la Marina para el litoral. Solo en destinos con mar.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M20 4c2 0 3 2 3 4v9l12 7v4l-12-3v7l4 3v3l-7-2-7 2v-3l4-3v-7l-12 3v-4l12-7V8c0-2 1-4 3-4Z"/></svg>
+        <span><strong>Aeropuerto</strong> Niebla o tormenta prevista en el aeropuerto del destino, o aeropuerto cerrado.</span></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true" class="dibujo"><path d="M3 22h7l3-9 5 18 5-24 4 15h10"/></svg>
+        <span><strong>Sismos</strong> De magnitud 4.5 o más a 300 km o menos en las últimas 24 horas. Se informan, pero no cambian el color.</span></li>
+    </ul>
+  </section>
+
+  <section class="probabilidad" aria-labelledby="titulo-probabilidad">
+    <h3 id="titulo-probabilidad">Probabilidad de lluvia</h3>
+    <table class="escala-prob">
+      <caption class="explica">Escala de la Organización Meteorológica Mundial</caption>
+      <thead><tr><th scope="col">Probabilidad</th><th scope="col">Palabra</th></tr></thead>
+      <tbody>
+        <tr><td>más de 99 %</td><td>sumamente probable</td></tr>
+        <tr><td>90 a 99 %</td><td>muy probable</td></tr>
+        <tr><td>70 a 89 %</td><td>probable</td></tr>
+        <tr><td>55 a 69 %</td><td>más probable que improbable</td></tr>
+        <tr><td>45 a 54 %</td><td>tan probable como improbable</td></tr>
+        <tr><td>30 a 44 %</td><td>más improbable que probable</td></tr>
+        <tr><td>10 a 29 %</td><td>poco probable</td></tr>
+        <tr><td>1 a 9 %</td><td>muy poco probable</td></tr>
+        <tr><td>menos de 1 %</td><td>sumamente improbable</td></tr>
+      </tbody>
+    </table>
+    <p class="explica">Los avisos del SENAMHI expresan nivel de peligro, no probabilidad.</p>
+    <p class="explica">La probabilidad se calcula en cuadros de unos 28 km; en valles estrechos puede variar.</p>
+  </section>
+
+  </details>
+
+  <details class="plegable" id="plegable-fuentes">
+    <summary><h2>Fuentes de los datos</h2></summary>
+    <section class="fuentes" aria-label="Fuentes de los datos">
+      <ul id="fuentes"></ul>
+      <p class="sutran">Para el estado de las carreteras en todo el país, consulta las <a href="https://alertasviales.sutran.gob.pe/" rel="noopener noreferrer" target="_blank">alertas viales de SUTRAN</a>. Esa fuente no se lee aquí.</p>
+      <p class="credito" id="credito"></p>
+      <p class="credito">Probabilidades y mapas de lluvia y de temperatura (esta, ajustada a la altura del terreno): ECMWF, datos abiertos, licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>, procesados por VIPAC.</p>
+    </section>
+  </details>
+
+    <footer class="pie">
+      <p>Herramienta interna de VIPAC. Los avisos pueden cambiar durante el día.</p>
+    </footer>
+  </div>
+
+  <dialog class="resumen" id="resumen" aria-labelledby="resumen-titulo">
+    <h2 id="resumen-titulo">Resumen para compartir</h2>
+    <p>Revisa el texto, cópialo y pégalo en WhatsApp o en un correo.</p>
+    <textarea id="resumen-texto" rows="16" aria-label="Texto del resumen"></textarea>
+    <div class="resumen-botones"><button type="button" id="resumen-copiar" class="principal">Copiar texto</button><button type="button" id="resumen-cerrar">Cerrar</button></div>
+  </dialog>
+</body>
+</html>
