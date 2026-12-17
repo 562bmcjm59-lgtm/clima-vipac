@@ -1,14 +1,14 @@
 {
  "muestra": false,
- "generado": "2026-12-15T13:51:41-05:00",
+ "generado": "2026-12-17T09:47:05-05:00",
  "dias": [
-  "2026-12-15",
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23"
  ],
  "fuentes": [
   {
@@ -17,7 +17,7 @@
    "url": "https://www.senamhi.gob.pe/?&p=aviso-meteorologico",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "mtc",
@@ -25,7 +25,7 @@
    "url": "https://saecoe.mtc.gob.pe/visor",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "metno",
@@ -33,7 +33,7 @@
    "url": "https://www.met.no/en",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "dhn",
@@ -41,7 +41,7 @@
    "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "aviacion",
@@ -49,7 +49,7 @@
    "url": "https://aviationweather.gov/",
    "estado": "parcial",
    "mensaje": "Sin pronóstico ni reporte reciente de: aeropuerto de Nasca.",
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "igp",
@@ -57,7 +57,7 @@
    "url": "https://ultimosismo.igp.gob.pe/",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   },
   {
    "id": "ecmwf",
@@ -65,7 +65,7 @@
    "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-15T13:51:41-05:00"
+   "consultado": "2026-12-17T09:47:05-05:00"
   }
  ],
  "elNino": {
@@ -81,33 +81,6 @@
   "url": "https://enfen.imarpe.gob.pe/"
  },
  "avisos": [
-  {
-   "id": "senamhi-513",
-   "numero": 513,
-   "titulo": "Incremento de viento en la sierra sur",
-   "nivel": "amarillo",
-   "inicio": "2026-12-13",
-   "fin": "2026-12-15",
-   "fenomeno": "viento",
-   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29444&c=00&d=SENA",
-   "destinos": [
-    "colca",
-    "puno"
-   ]
-  },
-  {
-   "id": "senamhi-514",
-   "numero": 514,
-   "titulo": "Incremento de temperatura diurna en la selva",
-   "nivel": "amarillo",
-   "inicio": "2026-12-13",
-   "fin": "2026-12-15",
-   "fenomeno": "calor",
-   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29445&c=00&d=SENA",
-   "destinos": [
-    "tarapoto"
-   ]
-  },
   {
    "id": "senamhi-516",
    "numero": 516,
@@ -201,6 +174,63 @@
    "destinos": [
     "lima"
    ]
+  },
+  {
+   "id": "senamhi-521",
+   "numero": 521,
+   "titulo": "Incremento de temperatura diurna en la selva",
+   "nivel": "naranja",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-18",
+   "fenomeno": "calor",
+   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29464&c=00&d=SENA",
+   "destinos": [
+    "puerto-maldonado",
+    "tarapoto"
+   ]
+  },
+  {
+   "id": "senamhi-522",
+   "numero": 522,
+   "titulo": "Precipitaciones en la costa norte y centro; y sierra",
+   "nivel": "rojo",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-20",
+   "fenomeno": "lluvia",
+   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29465&c=00&d=SENA",
+   "destinos": [
+    "trujillo",
+    "chiclayo",
+    "mancora",
+    "huaraz",
+    "cajamarca"
+   ]
+  },
+  {
+   "id": "senamhi-523",
+   "numero": 523,
+   "titulo": "Llovizna en la costa sur",
+   "nivel": "naranja",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-20",
+   "fenomeno": "lluvia",
+   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29466&c=00&d=SENA",
+   "destinos": []
+  },
+  {
+   "id": "senamhi-524",
+   "numero": 524,
+   "titulo": "Incremento de viento en la sierra sur",
+   "nivel": "amarillo",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "fenomeno": "viento",
+   "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico-vigente&a=2026&b=29467&c=00&d=SENA",
+   "destinos": [
+    "puno",
+    "cusco",
+    "vinicunca"
+   ]
   }
  ],
  "destinos": [
@@ -213,132 +243,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "naranja",
-     "tmin": 24.2,
-     "tmax": 27.8,
-     "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 1,
-     "probLimite": {
-      "mm": 1,
-      "pct": 1
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos a pie"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso de oleaje fuerte de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": []
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por viento (N.° 518)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": []
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 520)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Recorridos a pie",
-        "Traslados"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos a pie",
-      "Traslados"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 23.6,
-     "tmax": 28,
-     "lluviaMm": 0.4,
-     "simbolo": "cloudy",
-     "probLluvia": 20,
-     "probLimite": {
-      "mm": 1,
-      "pct": 20
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos a pie"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por viento (N.° 518)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": []
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 520)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Recorridos a pie",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": []
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos a pie",
-      "Traslados"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 23.9,
-     "tmax": 27.6,
-     "lluviaMm": 1.2,
+     "tmin": 24.9,
+     "tmax": 27.5,
+     "lluviaMm": 0.6,
      "simbolo": "cloudy",
-     "probLluvia": 32,
+     "probLluvia": 33,
      "probLimite": {
       "mm": 1,
-      "pct": 32
+      "pct": 33
      },
      "motivos": [
       {
@@ -366,6 +280,13 @@
         "Recorridos a pie",
         "Traslados"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso de oleaje ligero de la Marina (N.° 55-26)",
+       "fuente": "dhn",
+       "fenomeno": "oleaje",
+       "afecta": []
       }
      ],
      "informativos": [
@@ -382,14 +303,14 @@
     {
      "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 24.2,
-     "tmax": 28.1,
-     "lluviaMm": 0.3,
+     "tmin": 24.1,
+     "tmax": 27.8,
+     "lluviaMm": 0.1,
      "simbolo": "cloudy",
-     "probLluvia": 7,
+     "probLluvia": 14,
      "probLimite": {
       "mm": 1,
-      "pct": 7
+      "pct": 14
      },
      "motivos": [
       {
@@ -400,6 +321,13 @@
        "afecta": [
         "Recorridos a pie"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso de oleaje ligero de la Marina (N.° 55-26)",
+       "fuente": "dhn",
+       "fenomeno": "oleaje",
+       "afecta": []
       }
      ],
      "informativos": [
@@ -414,15 +342,15 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 24.2,
-     "tmax": 28.7,
+     "color": "verde",
+     "tmin": 23.8,
+     "tmax": 28.9,
      "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 6,
+     "simbolo": "cloudy",
+     "probLluvia": 2,
      "probLimite": {
       "mm": 1,
-      "pct": 6
+      "pct": 2
      },
      "motivos": [],
      "informativos": [],
@@ -431,14 +359,14 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 24,
-     "tmax": 28.4,
-     "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 9,
+     "tmin": 24.1,
+     "tmax": 29.1,
+     "lluviaMm": 0.1,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 29,
      "probLimite": {
       "mm": 1,
-      "pct": 9
+      "pct": 29
      },
      "motivos": [],
      "informativos": [],
@@ -447,14 +375,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 24.3,
-     "tmax": 28.3,
-     "lluviaMm": 0.6,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 20,
+     "tmin": 24.4,
+     "tmax": 28.7,
+     "lluviaMm": 0.5,
+     "simbolo": "fair_day",
+     "probLluvia": 29,
      "probLimite": {
       "mm": 1,
-      "pct": 20
+      "pct": 29
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 24.2,
+     "tmax": 28.5,
+     "lluviaMm": 1.2,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 21,
+     "probLimite": {
+      "mm": 1,
+      "pct": 21
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 24.1,
+     "tmax": 28.4,
+     "lluviaMm": 0.3,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 18,
+     "probLimite": {
+      "mm": 1,
+      "pct": 18
      },
      "motivos": [],
      "informativos": [],
@@ -472,82 +432,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "naranja",
-     "tmin": 22.6,
-     "tmax": 31.4,
-     "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 2,
-     "probLimite": {
-      "mm": 1,
-      "pct": 2
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visita al sitio arqueológico"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visita al sitio arqueológico"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 20.9,
-     "tmax": 31.2,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 10,
-     "probLimite": {
-      "mm": 1,
-      "pct": 10
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visita al sitio arqueológico"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visita al sitio arqueológico"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 22.3,
-     "tmax": 27.7,
-     "lluviaMm": 2.2,
-     "simbolo": "lightrain",
-     "probLluvia": 56,
+     "tmin": 23.5,
+     "tmax": 31.1,
+     "lluviaMm": 1.3,
+     "simbolo": "cloudy",
+     "probLluvia": 34,
      "probLimite": {
       "mm": 1,
-      "pct": 56
+      "pct": 34
      },
      "motivos": [
       {
@@ -558,16 +452,6 @@
        "afecta": [
         "Visita al sitio arqueológico"
        ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Lluvia en el pronóstico: 2,2 mm",
-       "fuente": "metno",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Visita al sitio arqueológico",
-        "Traslados"
-       ]
       }
      ],
      "informativos": [
@@ -577,21 +461,20 @@
       }
      ],
      "afecta": [
-      "Visita al sitio arqueológico",
-      "Traslados"
+      "Visita al sitio arqueológico"
      ]
     },
     {
      "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 22.1,
-     "tmax": 28.5,
-     "lluviaMm": 1.2,
+     "tmin": 21.6,
+     "tmax": 29.1,
+     "lluviaMm": 0.8,
      "simbolo": "cloudy",
-     "probLluvia": 13,
+     "probLluvia": 16,
      "probLimite": {
       "mm": 1,
-      "pct": 13
+      "pct": 16
      },
      "motivos": [
       {
@@ -616,15 +499,15 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 22.1,
-     "tmax": 30,
-     "lluviaMm": 0.9,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 2,
+     "color": "verde",
+     "tmin": 22.4,
+     "tmax": 31.7,
+     "lluviaMm": 0,
+     "simbolo": "cloudy",
+     "probLluvia": 0,
      "probLimite": {
       "mm": 1,
-      "pct": 2
+      "pct": 0
      },
      "motivos": [],
      "informativos": [],
@@ -633,14 +516,14 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 22.3,
-     "tmax": 31.5,
+     "tmin": 23,
+     "tmax": 31.8,
      "lluviaMm": 0.1,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 2,
+     "simbolo": "cloudy",
+     "probLluvia": 10,
      "probLimite": {
       "mm": 1,
-      "pct": 2
+      "pct": 10
      },
      "motivos": [],
      "informativos": [],
@@ -649,14 +532,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 22.3,
-     "tmax": 31.5,
-     "lluviaMm": 0.9,
-     "simbolo": "lightrain",
-     "probLluvia": 10,
+     "tmin": 23.1,
+     "tmax": 32,
+     "lluviaMm": 1.1,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 12,
      "probLimite": {
       "mm": 1,
-      "pct": 10
+      "pct": 12
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 22.8,
+     "tmax": 29.6,
+     "lluviaMm": 3.8,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 25,
+     "probLimite": {
+      "mm": 1,
+      "pct": 25
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 22.6,
+     "tmax": 30.5,
+     "lluviaMm": 0,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 15,
+     "probLimite": {
+      "mm": 1,
+      "pct": 15
      },
      "motivos": [],
      "informativos": [],
@@ -674,65 +589,10 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "naranja",
      "tmin": 25.4,
-     "tmax": 32.3,
-     "lluviaMm": 0,
-     "simbolo": "clearsky_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 1,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Actividades en el desierto",
-        "Visitas a viñedos"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso naranja del SENAMHI por viento (N.° 518)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": [
-        "Paseos en bote",
-        "Actividades en el desierto"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso de oleaje fuerte de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Paseos en bote"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Paseos en bote",
-      "Actividades en el desierto",
-      "Visitas a viñedos"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 23.5,
-     "tmax": 31.2,
+     "tmax": 31.6,
      "lluviaMm": 0,
      "simbolo": "partlycloudy_day",
      "probLluvia": 3,
@@ -763,7 +623,7 @@
       },
       {
        "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
+       "texto": "Aviso de oleaje ligero de la Marina (N.° 55-26)",
        "fuente": "dhn",
        "fenomeno": "oleaje",
        "afecta": [
@@ -784,12 +644,12 @@
      ]
     },
     {
-     "fecha": "2026-12-17",
+     "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 24.7,
-     "tmax": 31.5,
+     "tmin": 24.5,
+     "tmax": 31.6,
      "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
+     "simbolo": "fair_day",
      "probLluvia": 0,
      "probLimite": {
       "mm": 1,
@@ -807,13 +667,12 @@
        ]
       },
       {
-       "color": "naranja",
-       "texto": "Aviso naranja del SENAMHI por viento (N.° 518)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
+       "color": "amarillo",
+       "texto": "Aviso de oleaje ligero de la Marina (N.° 55-26)",
+       "fuente": "dhn",
+       "fenomeno": "oleaje",
        "afecta": [
-        "Paseos en bote",
-        "Actividades en el desierto"
+        "Paseos en bote"
        ]
       }
      ],
@@ -830,51 +689,16 @@
      ]
     },
     {
-     "fecha": "2026-12-18",
-     "color": "naranja",
-     "tmin": 24.7,
-     "tmax": 31.3,
+     "fecha": "2026-12-19",
+     "color": "verde",
+     "tmin": 24.9,
+     "tmax": 31.7,
      "lluviaMm": 0,
      "simbolo": "clearsky_day",
-     "probLluvia": 2,
+     "probLluvia": 1,
      "probLimite": {
       "mm": 1,
-      "pct": 2
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Actividades en el desierto",
-        "Visitas a viñedos"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Actividades en el desierto",
-      "Visitas a viñedos"
-     ]
-    },
-    {
-     "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 24.8,
-     "tmax": 31,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 3,
-     "probLimite": {
-      "mm": 1,
-      "pct": 3
+      "pct": 1
      },
      "motivos": [],
      "informativos": [],
@@ -883,14 +707,14 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 25.3,
+     "tmin": 25.4,
      "tmax": 32.1,
      "lluviaMm": 0,
-     "simbolo": "clearsky_day",
-     "probLluvia": 8,
+     "simbolo": "cloudy",
+     "probLluvia": 9,
      "probLimite": {
       "mm": 1,
-      "pct": 8
+      "pct": 9
      },
      "motivos": [],
      "informativos": [],
@@ -900,9 +724,41 @@
      "fecha": "2026-12-21",
      "color": null,
      "tmin": 25.3,
-     "tmax": 31.5,
+     "tmax": 31.1,
      "lluviaMm": 0,
      "simbolo": "clearsky_day",
+     "probLluvia": 17,
+     "probLimite": {
+      "mm": 1,
+      "pct": 17
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 24.9,
+     "tmax": 29.9,
+     "lluviaMm": 0,
+     "simbolo": "clearsky_day",
+     "probLluvia": 17,
+     "probLimite": {
+      "mm": 1,
+      "pct": 17
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 25.1,
+     "tmax": 32.2,
+     "lluviaMm": 0,
+     "simbolo": "partlycloudy_day",
      "probLluvia": 14,
      "probLimite": {
       "mm": 1,
@@ -924,82 +780,16 @@
    "nota": "No hay reportes recientes del aeropuerto de Nasca.",
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "amarillo",
-     "tmin": 23.1,
-     "tmax": 32.2,
-     "lluviaMm": 0,
-     "simbolo": "clearsky_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 1,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos al aire libre"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos al aire libre"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 21,
-     "tmax": 33.8,
-     "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 1,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos al aire libre"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos al aire libre"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "amarillo",
-     "tmin": 21,
-     "tmax": 32.1,
+     "tmin": 21.9,
+     "tmax": 31.5,
      "lluviaMm": 0,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 1,
+     "probLluvia": 0,
      "probLimite": {
       "mm": 1,
-      "pct": 1
+      "pct": 0
      },
      "motivos": [
       {
@@ -1025,10 +815,10 @@
     {
      "fecha": "2026-12-18",
      "color": "amarillo",
-     "tmin": 20.6,
-     "tmax": 32.6,
+     "tmin": 20.5,
+     "tmax": 33.8,
      "lluviaMm": 0,
-     "simbolo": "fair_day",
+     "simbolo": "partlycloudy_day",
      "probLluvia": 0,
      "probLimite": {
       "mm": 1,
@@ -1057,11 +847,11 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 20.8,
-     "tmax": 32,
+     "color": "verde",
+     "tmin": 20.9,
+     "tmax": 34.4,
      "lluviaMm": 0,
-     "simbolo": "cloudy",
+     "simbolo": "partlycloudy_day",
      "probLluvia": 0,
      "probLimite": {
       "mm": 1,
@@ -1074,14 +864,14 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 22.3,
-     "tmax": 33.5,
-     "lluviaMm": 0,
+     "tmin": 23.1,
+     "tmax": 33,
+     "lluviaMm": 0.1,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 3,
+     "probLluvia": 0,
      "probLimite": {
       "mm": 1,
-      "pct": 3
+      "pct": 0
      },
      "motivos": [],
      "informativos": [],
@@ -1090,14 +880,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 22.6,
-     "tmax": 33.4,
-     "lluviaMm": 0.3,
-     "simbolo": "fair_day",
-     "probLluvia": 6,
+     "tmin": 23.9,
+     "tmax": 33.9,
+     "lluviaMm": 0,
+     "simbolo": "cloudy",
+     "probLluvia": 7,
      "probLimite": {
       "mm": 1,
-      "pct": 6
+      "pct": 7
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 23.1,
+     "tmax": 31.4,
+     "lluviaMm": 0.1,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 7,
+     "probLimite": {
+      "mm": 1,
+      "pct": 7
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 22.1,
+     "tmax": 33.6,
+     "lluviaMm": 0,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 12,
+     "probLimite": {
+      "mm": 1,
+      "pct": 12
      },
      "motivos": [],
      "informativos": [],
@@ -1115,131 +937,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "naranja",
-     "tmin": 26.1,
-     "tmax": 30.3,
-     "lluviaMm": 1.2,
-     "simbolo": "lightrain",
-     "probLluvia": 88,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visitas a sitios arqueológicos"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Visitas a sitios arqueológicos",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visitas a sitios arqueológicos",
-      "Playa",
-      "Traslados"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 25.4,
-     "tmax": 30.1,
-     "lluviaMm": 2.8,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 98,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visitas a sitios arqueológicos"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por viento (N.° 518)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": []
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Visitas a sitios arqueológicos",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visitas a sitios arqueológicos",
-      "Playa",
-      "Traslados"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 25.4,
-     "tmax": 29.7,
-     "lluviaMm": 2,
-     "simbolo": "cloudy",
-     "probLluvia": 98,
+     "tmin": 26,
+     "tmax": 29.4,
+     "lluviaMm": 3.2,
+     "simbolo": "lightrain",
+     "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 13
+      "pct": 16
      },
      "motivos": [
       {
@@ -1283,14 +990,14 @@
     {
      "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 25.6,
-     "tmax": 28.2,
-     "lluviaMm": 2.2,
-     "simbolo": "lightrain",
-     "probLluvia": 99,
+     "tmin": 25.4,
+     "tmax": 29.4,
+     "lluviaMm": 2,
+     "simbolo": "cloudy",
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
-      "pct": 14
+      "pct": 16
      },
      "motivos": [
       {
@@ -1301,6 +1008,16 @@
        "afecta": [
         "Visitas a sitios arqueológicos"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
       }
      ],
      "informativos": [
@@ -1310,52 +1027,113 @@
       }
      ],
      "afecta": [
-      "Visitas a sitios arqueológicos"
+      "Visitas a sitios arqueológicos",
+      "Traslados"
      ]
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 25.4,
-     "tmax": 27.7,
-     "lluviaMm": 7.7,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 10,
-      "pct": 22
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 24.9,
-     "tmax": 29.3,
-     "lluviaMm": 6,
-     "simbolo": "rainshowers_day",
+     "color": "amarillo",
+     "tmin": 25.6,
+     "tmax": 30,
+     "lluviaMm": 7.4,
+     "simbolo": "rain",
      "probLluvia": 92,
      "probLimite": {
       "mm": 10,
-      "pct": 2
+      "pct": 6
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Visitas a sitios arqueológicos",
+      "Traslados"
+     ]
+    },
+    {
+     "fecha": "2026-12-20",
+     "color": "amarillo",
+     "tmin": 25.2,
+     "tmax": 30,
+     "lluviaMm": 4,
+     "simbolo": "lightrain",
+     "probLluvia": 96,
+     "probLimite": {
+      "mm": 10,
+      "pct": 6
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Visitas a sitios arqueológicos",
+      "Traslados"
+     ]
     },
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 25.2,
-     "tmax": 29.2,
-     "lluviaMm": 3.1,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 89,
+     "tmin": 25.4,
+     "tmax": 30.7,
+     "lluviaMm": 1.5,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 91,
      "probLimite": {
       "mm": 10,
-      "pct": 2
+      "pct": 8
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 26,
+     "tmax": 28.9,
+     "lluviaMm": 16.5,
+     "simbolo": "rain",
+     "probLluvia": 92,
+     "probLimite": {
+      "mm": 10,
+      "pct": 38
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 25.5,
+     "tmax": 30,
+     "lluviaMm": 1.5,
+     "simbolo": "cloudy",
+     "probLluvia": 90,
+     "probLimite": {
+      "mm": 10,
+      "pct": 1
      },
      "motivos": [],
      "informativos": [],
@@ -1373,124 +1151,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "naranja",
-     "tmin": 26.4,
-     "tmax": 31.1,
-     "lluviaMm": 0.5,
-     "simbolo": "cloudy",
-     "probLluvia": 32,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visitas a sitios arqueológicos"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Visitas a sitios arqueológicos",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visitas a sitios arqueológicos",
-      "Playa",
-      "Traslados"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 25.9,
-     "tmax": 30.7,
-     "lluviaMm": 1.2,
-     "simbolo": "cloudy",
-     "probLluvia": 84,
-     "probLimite": {
-      "mm": 10,
-      "pct": 8
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Visitas a sitios arqueológicos"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Visitas a sitios arqueológicos",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Visitas a sitios arqueológicos",
-      "Playa",
-      "Traslados"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 25.6,
-     "tmax": 30.7,
-     "lluviaMm": 0.4,
+     "tmin": 26.6,
+     "tmax": 31.3,
+     "lluviaMm": 0.7,
      "simbolo": "cloudy",
-     "probLluvia": 75,
+     "probLluvia": 86,
      "probLimite": {
       "mm": 10,
-      "pct": 11
+      "pct": 14
      },
      "motivos": [
       {
@@ -1527,14 +1197,14 @@
     {
      "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 25.9,
-     "tmax": 30,
-     "lluviaMm": 8.1,
-     "simbolo": "cloudy",
-     "probLluvia": 89,
+     "tmin": 25.6,
+     "tmax": 31.3,
+     "lluviaMm": 8.7,
+     "simbolo": "lightrain",
+     "probLluvia": 99,
      "probLimite": {
       "mm": 10,
-      "pct": 15
+      "pct": 51
      },
      "motivos": [
       {
@@ -1559,47 +1229,121 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 25.6,
-     "tmax": 29.7,
-     "lluviaMm": 16.6,
-     "simbolo": "heavyrain",
+     "color": "amarillo",
+     "tmin": 25.1,
+     "tmax": 30.2,
+     "lluviaMm": 27,
+     "simbolo": "rain",
      "probLluvia": 99,
      "probLimite": {
       "mm": 10,
-      "pct": 45
+      "pct": 77
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Visitas a sitios arqueológicos",
+      "Traslados"
+     ]
     },
     {
      "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 25.4,
-     "tmax": 30.2,
-     "lluviaMm": 7.1,
-     "simbolo": "lightrain",
-     "probLluvia": 81,
+     "color": "amarillo",
+     "tmin": 25,
+     "tmax": 29.8,
+     "lluviaMm": 13.2,
+     "simbolo": "heavyrain",
+     "probLluvia": 93,
      "probLimite": {
       "mm": 10,
-      "pct": 18
+      "pct": 33
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Visitas a sitios arqueológicos",
+      "Traslados"
+     ]
     },
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 25.3,
+     "tmin": 25.1,
      "tmax": 30.3,
-     "lluviaMm": 7.3,
+     "lluviaMm": 2.7,
      "simbolo": "lightrainshowers_day",
-     "probLluvia": 74,
+     "probLluvia": 80,
      "probLimite": {
       "mm": 10,
-      "pct": 20
+      "pct": 23
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": "amarillo",
+     "tmin": 25.5,
+     "tmax": 28.5,
+     "lluviaMm": 28,
+     "simbolo": "heavyrain",
+     "probLluvia": 99,
+     "probLimite": {
+      "mm": 10,
+      "pct": 70
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia de 10 mm o más: 70 % de probabilidad",
+       "fuente": "ecmwf",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Visitas a sitios arqueológicos",
+      "Traslados"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 25.3,
+     "tmax": 29.9,
+     "lluviaMm": 0.6,
+     "simbolo": "cloudy",
+     "probLluvia": 68,
+     "probLimite": {
+      "mm": 10,
+      "pct": 13
      },
      "motivos": [],
      "informativos": [],
@@ -1617,72 +1361,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "rojo",
      "tmin": 26.1,
-     "tmax": 29.8,
-     "lluviaMm": 6.4,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 82,
-     "probLimite": {
-      "mm": 10,
-      "pct": 6
-     },
-     "motivos": [
-      {
-       "color": "rojo",
-       "texto": "Aviso rojo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Playa",
-        "Paseos en bote",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Playa"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
-       "afecta": [
-        "Playa",
-        "Paseos en bote"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Playa",
-      "Paseos en bote",
-      "Traslados"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "rojo",
-     "tmin": 25.7,
-     "tmax": 29.6,
-     "lluviaMm": 24.8,
-     "simbolo": "heavyrain",
+     "tmax": 29.1,
+     "lluviaMm": 94.5,
+     "simbolo": "rain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 95
+      "pct": 83
      },
      "motivos": [
       {
@@ -1707,12 +1395,11 @@
       },
       {
        "color": "amarillo",
-       "texto": "Aviso de oleaje moderado de la Marina (N.° 54-26)",
-       "fuente": "dhn",
-       "fenomeno": "oleaje",
+       "texto": "Tormenta prevista en el aeropuerto, de 14:00 a 18:00",
+       "fuente": "aviacion",
+       "fenomeno": "aeropuerto",
        "afecta": [
-        "Playa",
-        "Paseos en bote"
+        "Vuelos"
        ]
       }
      ],
@@ -1725,63 +1412,64 @@
      "afecta": [
       "Playa",
       "Paseos en bote",
-      "Traslados"
-     ]
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "rojo",
-     "tmin": 25.4,
-     "tmax": 29.9,
-     "lluviaMm": 38.8,
-     "simbolo": "rain",
-     "probLluvia": 99,
-     "probLimite": {
-      "mm": 10,
-      "pct": 62
-     },
-     "motivos": [
-      {
-       "color": "rojo",
-       "texto": "Aviso rojo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Playa",
-        "Paseos en bote",
-        "Traslados"
-       ]
-      },
-      {
-       "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Playa",
-      "Paseos en bote",
-      "Traslados"
+      "Traslados",
+      "Vuelos"
      ]
     },
     {
      "fecha": "2026-12-18",
      "color": "naranja",
-     "tmin": 25.4,
-     "tmax": 28.6,
-     "lluviaMm": 15.2,
-     "simbolo": "rain",
-     "probLluvia": 86,
+     "tmin": 25.3,
+     "tmax": 28.9,
+     "lluviaMm": 18.3,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 97,
+     "probLimite": {
+      "mm": 10,
+      "pct": 33
+     },
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Playa"
+       ]
+      },
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Playa",
+        "Paseos en bote",
+        "Traslados"
+       ]
+      }
+     ],
+     "informativos": [
+      {
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
+       "fuente": "senamhi"
+      }
+     ],
+     "afecta": [
+      "Playa",
+      "Paseos en bote",
+      "Traslados"
+     ]
+    },
+    {
+     "fecha": "2026-12-19",
+     "color": "naranja",
+     "tmin": 24.1,
+     "tmax": 28.9,
+     "lluviaMm": 19.1,
+     "simbolo": "lightrain",
+     "probLluvia": 90,
      "probLimite": {
       "mm": 10,
       "pct": 34
@@ -1789,41 +1477,8 @@
      "motivos": [
       {
        "color": "naranja",
-       "texto": "Aviso rojo del SENAMHI por calor (N.° 516)",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 522)",
        "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Playa"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Playa"
-     ]
-    },
-    {
-     "fecha": "2026-12-19",
-     "color": "amarillo",
-     "tmin": 25.5,
-     "tmax": 28.7,
-     "lluviaMm": 15.3,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 98,
-     "probLimite": {
-      "mm": 10,
-      "pct": 62
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Lluvia de 10 mm o más: 62 % de probabilidad",
-       "fuente": "ecmwf",
        "fenomeno": "lluvia",
        "afecta": [
         "Playa",
@@ -1841,21 +1496,21 @@
     },
     {
      "fecha": "2026-12-20",
-     "color": "amarillo",
-     "tmin": 25.1,
-     "tmax": 29,
-     "lluviaMm": 11.5,
-     "simbolo": "rain",
-     "probLluvia": 98,
+     "color": "naranja",
+     "tmin": 25.7,
+     "tmax": 29.6,
+     "lluviaMm": 8.9,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 92,
      "probLimite": {
       "mm": 10,
-      "pct": 61
+      "pct": 41
      },
      "motivos": [
       {
-       "color": "amarillo",
-       "texto": "Lluvia de 10 mm o más: 61 % de probabilidad",
-       "fuente": "ecmwf",
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
        "fenomeno": "lluvia",
        "afecta": [
         "Playa",
@@ -1874,19 +1529,67 @@
     {
      "fecha": "2026-12-21",
      "color": "amarillo",
-     "tmin": 25.5,
-     "tmax": 28.7,
-     "lluviaMm": 50.2,
+     "tmin": 25.9,
+     "tmax": 29.5,
+     "lluviaMm": 31.5,
      "simbolo": "heavyrain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 71
+      "pct": 80
      },
      "motivos": [
       {
        "color": "amarillo",
-       "texto": "Lluvia de 10 mm o más: 71 % de probabilidad",
+       "texto": "Lluvia de 10 mm o más: 80 % de probabilidad",
+       "fuente": "ecmwf",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Playa",
+        "Paseos en bote",
+        "Traslados"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Playa",
+      "Paseos en bote",
+      "Traslados"
+     ]
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 25.3,
+     "tmax": 28.9,
+     "lluviaMm": 2.4,
+     "simbolo": "cloudy",
+     "probLluvia": 82,
+     "probLimite": {
+      "mm": 10,
+      "pct": 37
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": "amarillo",
+     "tmin": 26,
+     "tmax": 29,
+     "lluviaMm": 7.2,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 96,
+     "probLimite": {
+      "mm": 10,
+      "pct": 54
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia de 10 mm o más: 54 % de probabilidad",
        "fuente": "ecmwf",
        "fenomeno": "lluvia",
        "afecta": [
@@ -1915,76 +1618,10 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "amarillo",
-     "tmin": 17.5,
-     "tmax": 25.9,
-     "lluviaMm": 0,
-     "simbolo": "clearsky_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos a pie"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos a pie"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 14.9,
-     "tmax": 28,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos a pie"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos a pie"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "amarillo",
-     "tmin": 14.9,
-     "tmax": 25.8,
+     "tmin": 17.6,
+     "tmax": 26.5,
      "lluviaMm": 0,
      "simbolo": "fair_day",
      "probLluvia": 0,
@@ -2016,8 +1653,8 @@
     {
      "fecha": "2026-12-18",
      "color": "amarillo",
-     "tmin": 16.4,
-     "tmax": 24.9,
+     "tmin": 15.2,
+     "tmax": 26.5,
      "lluviaMm": 0,
      "simbolo": "fair_day",
      "probLluvia": 0,
@@ -2048,9 +1685,9 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 16.3,
-     "tmax": 24.6,
+     "color": "verde",
+     "tmin": 15,
+     "tmax": 25.5,
      "lluviaMm": 0,
      "simbolo": "partlycloudy_day",
      "probLluvia": 0,
@@ -2066,10 +1703,10 @@
      "fecha": "2026-12-20",
      "color": null,
      "tmin": 16.3,
-     "tmax": 25.2,
+     "tmax": 25.3,
      "lluviaMm": 0,
-     "simbolo": "clearsky_day",
-     "probLluvia": 4,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 3,
      "probLimite": {
       "mm": 10,
       "pct": 0
@@ -2081,14 +1718,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 15.5,
-     "tmax": 24.5,
-     "lluviaMm": 0.2,
+     "tmin": 15.4,
+     "tmax": 24.2,
+     "lluviaMm": 0,
      "simbolo": "partlycloudy_day",
      "probLluvia": 5,
      "probLimite": {
       "mm": 10,
       "pct": 0
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 17,
+     "tmax": 24.3,
+     "lluviaMm": 0.1,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 17,
+     "probLimite": {
+      "mm": 10,
+      "pct": 0
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 16.8,
+     "tmax": 24,
+     "lluviaMm": 2.4,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 78,
+     "probLimite": {
+      "mm": 10,
+      "pct": 13
      },
      "motivos": [],
      "informativos": [],
@@ -2106,75 +1775,10 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "amarillo",
-     "tmin": 8.8,
-     "tmax": 21.5,
-     "lluviaMm": 0.2,
-     "simbolo": "fair_day",
-     "probLluvia": 45,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por viento (N.° 513)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": [
-        "Miradores y caminatas"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Miradores y caminatas"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Miradores y caminatas"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 5.2,
-     "tmax": 22.5,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Miradores y caminatas"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Miradores y caminatas"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "amarillo",
-     "tmin": 4.6,
-     "tmax": 23.8,
+     "tmin": 10.3,
+     "tmax": 24.8,
      "lluviaMm": 0,
      "simbolo": "fair_day",
      "probLluvia": 0,
@@ -2201,9 +1805,9 @@
     {
      "fecha": "2026-12-18",
      "color": "amarillo",
-     "tmin": 8.4,
+     "tmin": 7.3,
      "tmax": 24.2,
-     "lluviaMm": 0.1,
+     "lluviaMm": 0,
      "simbolo": "fair_day",
      "probLluvia": 0,
      "probLimite": {
@@ -2228,9 +1832,9 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 9,
-     "tmax": 25.4,
+     "color": "verde",
+     "tmin": 7.3,
+     "tmax": 25.2,
      "lluviaMm": 0,
      "simbolo": "partlycloudy_day",
      "probLluvia": 0,
@@ -2245,11 +1849,11 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 9.1,
-     "tmax": 24.7,
-     "lluviaMm": 0.1,
-     "simbolo": "cloudy",
-     "probLluvia": 40,
+     "tmin": 9.6,
+     "tmax": 22.7,
+     "lluviaMm": 2.6,
+     "simbolo": "lightrain",
+     "probLluvia": 31,
      "probLimite": {
       "mm": 10,
       "pct": 0
@@ -2261,14 +1865,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 10.4,
+     "tmin": 8.8,
      "tmax": 22.7,
-     "lluviaMm": 1.7,
+     "lluviaMm": 1.1,
      "simbolo": "lightrainshowers_day",
-     "probLluvia": 75,
+     "probLluvia": 76,
      "probLimite": {
       "mm": 10,
-      "pct": 1
+      "pct": 0
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 9.8,
+     "tmax": 22.2,
+     "lluviaMm": 1.6,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 96,
+     "probLimite": {
+      "mm": 10,
+      "pct": 6
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 9.1,
+     "tmax": 16.7,
+     "lluviaMm": 7.9,
+     "simbolo": "rain",
+     "probLluvia": 96,
+     "probLimite": {
+      "mm": 10,
+      "pct": 6
      },
      "motivos": [],
      "informativos": [],
@@ -2286,27 +1922,18 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "amarillo",
-     "tmin": 8.8,
-     "tmax": 19.3,
+     "tmin": 11.6,
+     "tmax": 20.3,
      "lluviaMm": 0,
      "simbolo": "fair_day",
-     "probLluvia": 4,
+     "probLluvia": 0,
      "probLimite": {
       "mm": 10,
       "pct": 0
      },
      "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por viento (N.° 513)",
-       "fuente": "senamhi",
-       "fenomeno": "viento",
-       "afecta": [
-        "Navegación en el Titicaca"
-       ]
-      },
       {
        "color": "amarillo",
        "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
@@ -2328,75 +1955,18 @@
      ],
      "informativos": [],
      "afecta": [
-      "Navegación en el Titicaca",
       "Recorridos al aire libre",
       "Carretera"
      ]
     },
     {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 4.1,
-     "tmax": 19.6,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos al aire libre"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Recorridos al aire libre"
-     ]
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "amarillo",
-     "tmin": 5.5,
-     "tmax": 20,
-     "lluviaMm": 0,
-     "simbolo": "fair_day",
-     "probLluvia": 0,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso naranja del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi",
-       "fenomeno": "calor",
-       "afecta": [
-        "Recorridos al aire libre"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Recorridos al aire libre"
-     ]
-    },
-    {
      "fecha": "2026-12-18",
      "color": "amarillo",
-     "tmin": 8.3,
-     "tmax": 19.5,
-     "lluviaMm": 0.2,
-     "simbolo": "cloudy",
-     "probLluvia": 1,
+     "tmin": 7.4,
+     "tmax": 20.1,
+     "lluviaMm": 0,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 3,
      "probLimite": {
       "mm": 10,
       "pct": 0
@@ -2419,47 +1989,115 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 8.2,
-     "tmax": 20.4,
-     "lluviaMm": 0,
+     "color": "amarillo",
+     "tmin": 6.4,
+     "tmax": 19.6,
+     "lluviaMm": 0.3,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 2,
+     "probLluvia": 3,
      "probLimite": {
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Navegación en el Titicaca"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Navegación en el Titicaca"
+     ]
     },
     {
      "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 8.5,
-     "tmax": 18.8,
-     "lluviaMm": 0.3,
+     "color": "amarillo",
+     "tmin": 9,
+     "tmax": 18.6,
+     "lluviaMm": 2,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 52,
+     "probLluvia": 75,
      "probLimite": {
       "mm": 10,
       "pct": 0
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Navegación en el Titicaca"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Navegación en el Titicaca"
+     ]
+    },
+    {
+     "fecha": "2026-12-21",
+     "color": "amarillo",
+     "tmin": 9.1,
+     "tmax": 16.7,
+     "lluviaMm": 4.5,
+     "simbolo": "clearsky_day",
+     "probLluvia": 62,
+     "probLimite": {
+      "mm": 10,
+      "pct": 1
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Navegación en el Titicaca"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Navegación en el Titicaca"
+     ]
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 9.2,
+     "tmax": 16.9,
+     "lluviaMm": 1.6,
+     "simbolo": "clearsky_day",
+     "probLluvia": 75,
+     "probLimite": {
+      "mm": 10,
+      "pct": 3
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-23",
      "color": null,
-     "tmin": 10.5,
-     "tmax": 17.7,
-     "lluviaMm": 1.5,
-     "simbolo": "clearsky_day",
-     "probLluvia": 48,
+     "tmin": 8.7,
+     "tmax": 18.2,
+     "lluviaMm": 0.9,
+     "simbolo": "fair_day",
+     "probLluvia": 59,
      "probLimite": {
       "mm": 10,
-      "pct": 0
+      "pct": 2
      },
      "motivos": [],
      "informativos": [],
@@ -2486,55 +2124,13 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "verde",
-     "tmin": 11.2,
-     "tmax": 21.1,
-     "lluviaMm": 0.3,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 70,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": 9.2,
-     "tmax": 22,
-     "lluviaMm": 1.4,
-     "simbolo": "cloudy",
-     "probLluvia": 51,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
      "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": 8.9,
-     "tmax": 22.2,
-     "lluviaMm": 1.8,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 64,
+     "tmin": 13.2,
+     "tmax": 24.2,
+     "lluviaMm": 0.2,
+     "simbolo": "cloudy",
+     "probLluvia": 41,
      "probLimite": {
       "mm": 10,
       "pct": 0
@@ -2550,15 +2146,15 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 12.1,
-     "tmax": 19,
-     "lluviaMm": 3.1,
-     "simbolo": "rain",
-     "probLluvia": 83,
+     "color": "verde",
+     "tmin": 11.4,
+     "tmax": 20.8,
+     "lluviaMm": 4.7,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
-      "pct": 0
+      "pct": 1
      },
      "motivos": [],
      "informativos": [
@@ -2571,28 +2167,56 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 10.9,
-     "tmax": 22.3,
-     "lluviaMm": 1.3,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 83,
+     "color": "amarillo",
+     "tmin": 9.4,
+     "tmax": 19.9,
+     "lluviaMm": 4.5,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 93,
      "probLimite": {
       "mm": 10,
       "pct": 0
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Vuelos"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Vuelos"
+     ]
+    },
+    {
+     "fecha": "2026-12-20",
+     "color": null,
+     "tmin": 10.4,
+     "tmax": 14.6,
+     "lluviaMm": 6.2,
+     "simbolo": "lightrain",
+     "probLluvia": 97,
+     "probLimite": {
+      "mm": 10,
+      "pct": 4
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
     },
     {
-     "fecha": "2026-12-20",
+     "fecha": "2026-12-21",
      "color": null,
-     "tmin": 11.3,
-     "tmax": 20.4,
-     "lluviaMm": 3.9,
+     "tmin": 10.1,
+     "tmax": 17.1,
+     "lluviaMm": 2.7,
      "simbolo": "lightrainshowers_day",
-     "probLluvia": 93,
+     "probLluvia": 92,
      "probLimite": {
       "mm": 10,
       "pct": 3
@@ -2602,16 +2226,32 @@
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-22",
      "color": null,
-     "tmin": 10.5,
-     "tmax": 19.2,
-     "lluviaMm": 3,
-     "simbolo": "fair_day",
-     "probLluvia": 83,
+     "tmin": 8.3,
+     "tmax": 19.3,
+     "lluviaMm": 7.9,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 97,
      "probLimite": {
       "mm": 10,
-      "pct": 0
+      "pct": 12
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 10.2,
+     "tmax": 20.1,
+     "lluviaMm": 3.2,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 92,
+     "probLimite": {
+      "mm": 10,
+      "pct": 10
      },
      "motivos": [],
      "informativos": [],
@@ -2629,58 +2269,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "verde",
-     "tmin": 14.1,
-     "tmax": 22.2,
-     "lluviaMm": 0,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 95,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": 12,
-     "tmax": 23.6,
-     "lluviaMm": 0.5,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 86,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
      "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": 11.7,
-     "tmax": 25.4,
-     "lluviaMm": 0.8,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 93,
+     "tmin": 15.2,
+     "tmax": 26.6,
+     "lluviaMm": 0.1,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 94,
      "probLimite": {
       "mm": 10,
-      "pct": 2
+      "pct": 0
      },
      "motivos": [],
      "informativos": [
@@ -2693,15 +2291,15 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 12.7,
-     "tmax": 19.9,
-     "lluviaMm": 3.1,
-     "simbolo": "lightrainshowers_day",
+     "color": "verde",
+     "tmin": 11.9,
+     "tmax": 22.9,
+     "lluviaMm": 3.2,
+     "simbolo": "rainshowers_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 2
+      "pct": 10
      },
      "motivos": [],
      "informativos": [
@@ -2714,15 +2312,15 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 12.6,
-     "tmax": 20.6,
-     "lluviaMm": 1.5,
-     "simbolo": "lightrain",
-     "probLluvia": 95,
+     "color": "verde",
+     "tmin": 11.5,
+     "tmax": 23,
+     "lluviaMm": 6.7,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 1
+      "pct": 0
      },
      "motivos": [],
      "informativos": [],
@@ -2731,14 +2329,14 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 10.9,
-     "tmax": 20.4,
-     "lluviaMm": 5.6,
-     "simbolo": "rain",
-     "probLluvia": 100,
+     "tmin": 9.4,
+     "tmax": 19.1,
+     "lluviaMm": 5.9,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
-      "pct": 18
+      "pct": 13
      },
      "motivos": [],
      "informativos": [],
@@ -2747,14 +2345,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 11.7,
-     "tmax": 22.4,
-     "lluviaMm": 3.8,
-     "simbolo": "fair_day",
-     "probLluvia": 94,
+     "tmin": 12.4,
+     "tmax": 18.3,
+     "lluviaMm": 7.2,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 96,
      "probLimite": {
       "mm": 10,
-      "pct": 5
+      "pct": 16
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 10.9,
+     "tmax": 22.5,
+     "lluviaMm": 9.3,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 98,
+     "probLimite": {
+      "mm": 10,
+      "pct": 20
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 12.8,
+     "tmax": 23.2,
+     "lluviaMm": 6.3,
+     "simbolo": "rain",
+     "probLluvia": 98,
+     "probLimite": {
+      "mm": 10,
+      "pct": 28
      },
      "motivos": [],
      "informativos": [],
@@ -2772,16 +2402,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 18.1,
-     "tmax": 24.6,
-     "lluviaMm": 1.1,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 97,
+     "tmin": 19,
+     "tmax": 25.6,
+     "lluviaMm": 3.7,
+     "simbolo": "lightrain",
+     "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 0
+      "pct": 6
      },
      "motivos": [
       {
@@ -2796,67 +2426,7 @@
       },
       {
        "color": "amarillo",
-       "texto": "2 carreteras con tránsito restringido; la más cercana, a 9 km",
-       "fuente": "mtc",
-       "fenomeno": "via",
-       "afecta": [
-        "Tren",
-        "Buses de subida"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Tren",
-      "Buses de subida"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "naranja",
-     "tmin": 17.4,
-     "tmax": 25.5,
-     "lluviaMm": 5.4,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 98,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Tren interrumpido a 1 km. Reapertura sin confirmar",
-       "fuente": "mtc",
-       "fenomeno": "via",
-       "afecta": [
-        "Tren",
-        "Buses de subida"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Tren",
-      "Buses de subida"
-     ]
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "naranja",
-     "tmin": 17.2,
-     "tmax": 26.4,
-     "lluviaMm": 5.4,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 10,
-      "pct": 11
-     },
-     "motivos": [
-      {
-       "color": "naranja",
-       "texto": "Tren interrumpido a 1 km. Reapertura sin confirmar",
+       "texto": "Carretera con tránsito restringido a 16 km",
        "fuente": "mtc",
        "fenomeno": "via",
        "afecta": [
@@ -2873,47 +2443,89 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 18,
-     "tmax": 25.7,
-     "lluviaMm": 17.4,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 98,
-     "probLimite": {
-      "mm": 10,
-      "pct": 9
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 17.4,
-     "tmax": 23,
-     "lluviaMm": 4.9,
-     "simbolo": "lightrain",
+     "color": "naranja",
+     "tmin": 18.1,
+     "tmax": 27,
+     "lluviaMm": 9.1,
+     "simbolo": "rainshowers_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 12
+      "pct": 8
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Tren interrumpido a 1 km. Reapertura sin confirmar",
+       "fuente": "mtc",
+       "fenomeno": "via",
+       "afecta": [
+        "Tren",
+        "Buses de subida"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Tren",
+      "Buses de subida"
+     ]
+    },
+    {
+     "fecha": "2026-12-19",
+     "color": "naranja",
+     "tmin": 17,
+     "tmax": 21.9,
+     "lluviaMm": 13.4,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 10,
+      "pct": 22
+     },
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Tren interrumpido a 1 km. Reapertura sin confirmar",
+       "fuente": "mtc",
+       "fenomeno": "via",
+       "afecta": [
+        "Tren",
+        "Buses de subida"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Lluvia en el pronóstico: 13,4 mm",
+       "fuente": "metno",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Tren",
+        "Buses de subida",
+        "Visita a la ciudadela",
+        "Camino Inca"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Tren",
+      "Buses de subida",
+      "Visita a la ciudadela",
+      "Camino Inca"
+     ]
     },
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 16.3,
-     "tmax": 22.7,
-     "lluviaMm": 7.4,
+     "tmin": 15.4,
+     "tmax": 21.4,
+     "lluviaMm": 11,
      "simbolo": "rain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 32
+      "pct": 49
      },
      "motivos": [],
      "informativos": [],
@@ -2922,14 +2534,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 14.8,
-     "tmax": 25,
-     "lluviaMm": 14.3,
+     "tmin": 17.2,
+     "tmax": 21.5,
+     "lluviaMm": 13.9,
+     "simbolo": "rain",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 10,
+      "pct": 45
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 15.4,
+     "tmax": 20.4,
+     "lluviaMm": 10.1,
+     "simbolo": "lightrain",
+     "probLluvia": 98,
+     "probLimite": {
+      "mm": 10,
+      "pct": 29
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 17.3,
+     "tmax": 24.3,
+     "lluviaMm": 10.1,
      "simbolo": "lightrainshowers_day",
      "probLluvia": 96,
      "probLimite": {
       "mm": 10,
-      "pct": 36
+      "pct": 14
      },
      "motivos": [],
      "informativos": [],
@@ -2944,14 +2588,6 @@
      "detalle": "Ferrocarril del Sur. Debido a las constantes precipitaciones pluviales se produjo derrumbe afectando totalmente la vía.",
      "lat": -13.160417141443036,
      "lon": -72.53666549886476
-    },
-    {
-     "tipo": "carretera",
-     "estado": "restringido",
-     "distanciaKm": 9,
-     "detalle": "PE-3SJ, Santa María - Santa Teresa, km 18+760 a 19+620. Debido a las condiciones de inestabilidad asociadas a una falla geológica se registraron derrumbes que obstruyen la plataforma.",
-     "lat": -13.116462428959238,
-     "lon": -72.60235816366428
     },
     {
      "tipo": "carretera",
@@ -2972,55 +2608,13 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "verde",
-     "tmin": 0.8,
-     "tmax": 9.7,
-     "lluviaMm": 0.4,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 73,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": -1.6,
-     "tmax": 9.4,
-     "lluviaMm": 3.1,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 76,
-     "probLimite": {
-      "mm": 10,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": []
-    },
-    {
      "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": -0.5,
-     "tmax": 10.8,
-     "lluviaMm": 4.3,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 94,
+     "tmin": 1.2,
+     "tmax": 11.6,
+     "lluviaMm": 1.5,
+     "simbolo": "lightrain",
+     "probLluvia": 89,
      "probLimite": {
       "mm": 10,
       "pct": 0
@@ -3036,15 +2630,15 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 0.4,
-     "tmax": 7.7,
-     "lluviaMm": 6.8,
+     "color": "verde",
+     "tmin": -3.7,
+     "tmax": 9.1,
+     "lluviaMm": 7.6,
      "simbolo": "rain",
-     "probLluvia": 100,
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
-      "pct": 2
+      "pct": 8
      },
      "motivos": [],
      "informativos": [
@@ -3057,47 +2651,115 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 0.1,
-     "tmax": 9.3,
-     "lluviaMm": 2,
-     "simbolo": "lightrain",
-     "probLluvia": 93,
+     "color": "amarillo",
+     "tmin": -0.5,
+     "tmax": 10.1,
+     "lluviaMm": 4.4,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Caminata de altura"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Caminata de altura"
+     ]
     },
     {
      "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 0.9,
-     "tmax": 5,
-     "lluviaMm": 6.2,
-     "simbolo": "rain",
-     "probLluvia": 89,
+     "color": "amarillo",
+     "tmin": -0.6,
+     "tmax": 5.8,
+     "lluviaMm": 7.4,
+     "simbolo": "lightrain",
+     "probLluvia": 100,
      "probLimite": {
       "mm": 10,
-      "pct": 1
+      "pct": 3
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Caminata de altura"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Caminata de altura"
+     ]
+    },
+    {
+     "fecha": "2026-12-21",
+     "color": "amarillo",
+     "tmin": -0.7,
+     "tmax": 9.1,
+     "lluviaMm": 2.7,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 94,
+     "probLimite": {
+      "mm": 10,
+      "pct": 7
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Caminata de altura"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Caminata de altura"
+     ]
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 0.1,
+     "tmax": 7.6,
+     "lluviaMm": 4.9,
+     "simbolo": "lightrain",
+     "probLluvia": 97,
+     "probLimite": {
+      "mm": 10,
+      "pct": 15
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-23",
      "color": null,
-     "tmin": 0.2,
-     "tmax": 7.4,
-     "lluviaMm": 4.3,
+     "tmin": -1.2,
+     "tmax": 9.3,
+     "lluviaMm": 6.2,
      "simbolo": "rainshowers_day",
-     "probLluvia": 88,
+     "probLluvia": 97,
      "probLimite": {
       "mm": 10,
-      "pct": 5
+      "pct": 13
      },
      "motivos": [],
      "informativos": [],
@@ -3115,103 +2777,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "amarillo",
-     "tmin": 12.8,
-     "tmax": 21.7,
-     "lluviaMm": 7.9,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 99,
-     "probLimite": {
-      "mm": 10,
-      "pct": 48
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Caminatas",
-        "Carretera"
-       ]
-      },
-      {
-       "color": "amarillo",
-       "texto": "Carretera con tránsito restringido a 21 km",
-       "fuente": "mtc",
-       "fenomeno": "via",
-       "afecta": [
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      },
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Caminatas",
-      "Carretera"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 10.8,
-     "tmax": 23.1,
-     "lluviaMm": 9.1,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 10,
-      "pct": 34
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Caminatas",
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      },
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Caminatas",
-      "Carretera"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 9.5,
-     "tmax": 22.9,
-     "lluviaMm": 6.1,
-     "simbolo": "rain",
-     "probLluvia": 97,
+     "tmin": 13.7,
+     "tmax": 25.1,
+     "lluviaMm": 1,
+     "simbolo": "cloudy",
+     "probLluvia": 84,
      "probLimite": {
       "mm": 10,
-      "pct": 22
+      "pct": 7
      },
      "motivos": [
       {
@@ -3242,17 +2817,28 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 10.7,
-     "tmax": 21,
-     "lluviaMm": 7.6,
-     "simbolo": "rain",
-     "probLluvia": 86,
+     "color": "amarillo",
+     "tmin": 10.8,
+     "tmax": 24.3,
+     "lluviaMm": 2.5,
+     "simbolo": "lightrain",
+     "probLluvia": 80,
      "probLimite": {
       "mm": 10,
-      "pct": 11
+      "pct": 12
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
        "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
@@ -3263,67 +2849,149 @@
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 11.1,
-     "tmax": 23.7,
-     "lluviaMm": 2.5,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 72,
+     "color": "amarillo",
+     "tmin": 8.6,
+     "tmax": 24.7,
+     "lluviaMm": 0.8,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 56,
      "probLimite": {
       "mm": 10,
-      "pct": 12
+      "pct": 1
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 10.2,
-     "tmax": 23.2,
-     "lluviaMm": 1.2,
-     "simbolo": "fair_day",
-     "probLluvia": 72,
+     "color": "amarillo",
+     "tmin": 10.9,
+     "tmax": 23.4,
+     "lluviaMm": 4.3,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 87,
      "probLimite": {
       "mm": 10,
-      "pct": 18
+      "pct": 23
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 10.9,
-     "tmax": 23.4,
-     "lluviaMm": 8.3,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 75,
+     "tmin": 11.5,
+     "tmax": 22,
+     "lluviaMm": 13.2,
+     "simbolo": "heavyrainshowers_day",
+     "probLluvia": 88,
      "probLimite": {
       "mm": 10,
-      "pct": 25
+      "pct": 37
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": "amarillo",
+     "tmin": 11,
+     "tmax": 18.3,
+     "lluviaMm": 17.7,
+     "simbolo": "heavyrain",
+     "probLluvia": 95,
+     "probLimite": {
+      "mm": 10,
+      "pct": 57
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia de 10 mm o más: 57 % de probabilidad",
+       "fuente": "ecmwf",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": "amarillo",
+     "tmin": 12.3,
+     "tmax": 18.4,
+     "lluviaMm": 18.8,
+     "simbolo": "heavyrain",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 10,
+      "pct": 60
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia de 10 mm o más: 60 % de probabilidad",
+       "fuente": "ecmwf",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     }
    ],
-   "vias": [
-    {
-     "tipo": "carretera",
-     "estado": "restringido",
-     "distanciaKm": 21,
-     "detalle": "PE-3N, Catac - Huaraz, km 554+950 a 554+995. Debido a los daños que presenta la estructura del puente Ayacayana se encuentra restringida la transitabilidad vehicular en la vía.",
-     "lat": -9.708861428007848,
-     "lon": -77.46062457603531
-    }
-   ]
+   "vias": []
   },
   {
    "id": "cajamarca",
@@ -3334,94 +3002,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "amarillo",
-     "tmin": 12.9,
-     "tmax": 23.7,
-     "lluviaMm": 0.5,
-     "simbolo": "cloudy",
-     "probLluvia": 80,
-     "probLimite": {
-      "mm": 10,
-      "pct": 3
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Recorridos al aire libre",
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      },
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos al aire libre",
-      "Carretera"
-     ]
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 10.4,
-     "tmax": 23.7,
-     "lluviaMm": 4.5,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 10,
-      "pct": 30
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 519)",
-       "fuente": "senamhi",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Recorridos al aire libre",
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
-       "fuente": "senamhi"
-      },
-      {
-       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 517)",
-       "fuente": "senamhi"
-      }
-     ],
-     "afecta": [
-      "Recorridos al aire libre",
-      "Carretera"
-     ]
-    },
-    {
      "fecha": "2026-12-17",
      "color": "naranja",
-     "tmin": 10.8,
-     "tmax": 23.1,
-     "lluviaMm": 0.8,
-     "simbolo": "cloudy",
-     "probLluvia": 96,
+     "tmin": 13.9,
+     "tmax": 23.9,
+     "lluviaMm": 1.5,
+     "simbolo": "lightrain",
+     "probLluvia": 92,
      "probLimite": {
       "mm": 10,
-      "pct": 11
+      "pct": 6
      },
      "motivos": [
       {
@@ -3452,17 +3042,28 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
+     "color": "amarillo",
      "tmin": 10.6,
-     "tmax": 19.7,
-     "lluviaMm": 1.6,
+     "tmax": 23.5,
+     "lluviaMm": 1,
      "simbolo": "lightrainshowers_day",
      "probLluvia": 94,
      "probLimite": {
       "mm": 10,
-      "pct": 10
+      "pct": 2
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
        "texto": "Aviso amarillo del SENAMHI por calor (N.° 516)",
@@ -3473,32 +3074,79 @@
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 11.7,
-     "tmax": 21.2,
-     "lluviaMm": 4.5,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 100,
+     "color": "amarillo",
+     "tmin": 9.7,
+     "tmax": 24,
+     "lluviaMm": 5.6,
+     "simbolo": "lightrain",
+     "probLluvia": 98,
      "probLimite": {
       "mm": 10,
-      "pct": 16
+      "pct": 9
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-20",
+     "color": "amarillo",
+     "tmin": 12,
+     "tmax": 24,
+     "lluviaMm": 4.6,
+     "simbolo": "rain",
+     "probLluvia": 99,
+     "probLimite": {
+      "mm": 10,
+      "pct": 30
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 522)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
+    },
+    {
+     "fecha": "2026-12-21",
      "color": null,
-     "tmin": 11.4,
-     "tmax": 21.4,
-     "lluviaMm": 3.2,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 98,
+     "tmin": 11.7,
+     "tmax": 20,
+     "lluviaMm": 6.1,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 99,
      "probLimite": {
       "mm": 10,
       "pct": 23
@@ -3508,12 +3156,28 @@
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-22",
      "color": null,
-     "tmin": 11.4,
-     "tmax": 22.9,
-     "lluviaMm": 3.7,
-     "simbolo": "lightrainshowers_day",
+     "tmin": 11.2,
+     "tmax": 17.5,
+     "lluviaMm": 5,
+     "simbolo": "rain",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 10,
+      "pct": 22
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 11.8,
+     "tmax": 22.3,
+     "lluviaMm": 5.4,
+     "simbolo": "rainshowers_day",
      "probLluvia": 99,
      "probLimite": {
       "mm": 10,
@@ -3535,44 +3199,12 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "verde",
-     "tmin": 15.4,
-     "tmax": 23,
-     "lluviaMm": 6.8,
-     "simbolo": "rain",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 31
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": 14.2,
-     "tmax": 22.2,
-     "lluviaMm": 14.5,
-     "simbolo": "heavyrain",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 12
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
      "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": 13.9,
-     "tmax": 23.7,
-     "lluviaMm": 9.8,
-     "simbolo": "heavyrain",
+     "tmin": 15.3,
+     "tmax": 23.3,
+     "lluviaMm": 4.9,
+     "simbolo": "rain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
@@ -3584,11 +3216,59 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 13.9,
+     "color": "verde",
+     "tmin": 14.6,
      "tmax": 24.1,
-     "lluviaMm": 6.5,
-     "simbolo": "rainshowers_day",
+     "lluviaMm": 3,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 0
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-19",
+     "color": "verde",
+     "tmin": 13.6,
+     "tmax": 23.2,
+     "lluviaMm": 2.5,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 1
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-20",
+     "color": null,
+     "tmin": 14,
+     "tmax": 23.6,
+     "lluviaMm": 5.1,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 3
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-21",
+     "color": null,
+     "tmin": 13.4,
+     "tmax": 22.5,
+     "lluviaMm": 3.2,
+     "simbolo": "lightrainshowers_day",
      "probLluvia": 99,
      "probLimite": {
       "mm": 20,
@@ -3599,48 +3279,32 @@
      "afecta": []
     },
     {
-     "fecha": "2026-12-19",
+     "fecha": "2026-12-22",
      "color": null,
-     "tmin": 13.8,
-     "tmax": 24.4,
-     "lluviaMm": 3.5,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 7
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 14.6,
-     "tmax": 21.9,
-     "lluviaMm": 4.1,
-     "simbolo": "rainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 2
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-21",
-     "color": null,
-     "tmin": 13.4,
-     "tmax": 22.6,
-     "lluviaMm": 2.3,
-     "simbolo": "lightrain",
+     "tmin": 12.9,
+     "tmax": 19.3,
+     "lluviaMm": 0.9,
+     "simbolo": "cloudy",
      "probLluvia": 97,
      "probLimite": {
       "mm": 20,
-      "pct": 2
+      "pct": 1
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 12.4,
+     "tmax": 22.4,
+     "lluviaMm": 2.7,
+     "simbolo": "rainshowers_day",
+     "probLluvia": 92,
+     "probLimite": {
+      "mm": 20,
+      "pct": 4
      },
      "motivos": [],
      "informativos": [],
@@ -3658,16 +3322,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "amarillo",
-     "tmin": 25.4,
-     "tmax": 32.1,
-     "lluviaMm": 1.1,
-     "simbolo": "lightrainshowers_day",
+     "tmin": 25.2,
+     "tmax": 31.5,
+     "lluviaMm": 9,
+     "simbolo": "rain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 21
+      "pct": 10
      },
      "motivos": [
       {
@@ -3680,67 +3344,61 @@
        ]
       }
      ],
-     "informativos": [],
+     "informativos": [
+      {
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 521)",
+       "fuente": "senamhi"
+      }
+     ],
      "afecta": [
       "Traslados"
      ]
     },
     {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": 23.5,
-     "tmax": 32,
-     "lluviaMm": 6.2,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 23
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-17",
+     "fecha": "2026-12-18",
      "color": "verde",
      "tmin": 23.2,
-     "tmax": 32.1,
-     "lluviaMm": 16,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 1
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 23.8,
-     "tmax": 32.1,
-     "lluviaMm": 20.4,
+     "tmax": 31.6,
+     "lluviaMm": 11.1,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 95,
+     "probLluvia": 96,
      "probLimite": {
       "mm": 20,
-      "pct": 8
+      "pct": 4
      },
      "motivos": [],
-     "informativos": [],
+     "informativos": [
+      {
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 521)",
+       "fuente": "senamhi"
+      }
+     ],
      "afecta": []
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 25.2,
-     "tmax": 30,
-     "lluviaMm": 7.9,
+     "color": "verde",
+     "tmin": 23.6,
+     "tmax": 30.5,
+     "lluviaMm": 6.8,
      "simbolo": "lightrainshowers_day",
-     "probLluvia": 99,
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 10
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-20",
+     "color": null,
+     "tmin": 24.1,
+     "tmax": 29.6,
+     "lluviaMm": 9.2,
+     "simbolo": "cloudy",
+     "probLluvia": 100,
      "probLimite": {
       "mm": 20,
       "pct": 13
@@ -3750,13 +3408,13 @@
      "afecta": []
     },
     {
-     "fecha": "2026-12-20",
+     "fecha": "2026-12-21",
      "color": null,
-     "tmin": 23.9,
-     "tmax": 30.3,
-     "lluviaMm": 16.6,
+     "tmin": 24.3,
+     "tmax": 31.4,
+     "lluviaMm": 8.6,
      "simbolo": "lightrain",
-     "probLluvia": 92,
+     "probLluvia": 96,
      "probLimite": {
       "mm": 20,
       "pct": 11
@@ -3766,16 +3424,32 @@
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-22",
      "color": null,
-     "tmin": 23.7,
-     "tmax": 31.9,
-     "lluviaMm": 22.8,
-     "simbolo": "cloudy",
-     "probLluvia": 93,
+     "tmin": 23.6,
+     "tmax": 30.6,
+     "lluviaMm": 11.5,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 96,
      "probLimite": {
       "mm": 20,
-      "pct": 12
+      "pct": 2
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 25,
+     "tmax": 31,
+     "lluviaMm": 8.2,
+     "simbolo": "cloudy",
+     "probLluvia": 94,
+     "probLimite": {
+      "mm": 20,
+      "pct": 13
      },
      "motivos": [],
      "informativos": [],
@@ -3802,144 +3476,160 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": 23.2,
-     "tmax": 29.6,
-     "lluviaMm": 8.1,
+     "tmin": 22.8,
+     "tmax": 29.7,
+     "lluviaMm": 11.7,
      "simbolo": "lightrainshowers_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 25
+      "pct": 66
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 22.1,
-     "tmax": 30.5,
-     "lluviaMm": 27,
-     "simbolo": "lightrain",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 19
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Lluvia en el pronóstico: 27 mm",
-       "fuente": "metno",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Botes",
-        "Caminatas en la selva",
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Botes",
-      "Caminatas en la selva",
-      "Carretera"
-     ]
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "amarillo",
-     "tmin": 22.5,
-     "tmax": 30.9,
-     "lluviaMm": 26.9,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 40
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Lluvia en el pronóstico: 26,9 mm",
-       "fuente": "metno",
-       "fenomeno": "lluvia",
-       "afecta": [
-        "Botes",
-        "Caminatas en la selva",
-        "Carretera"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Botes",
-      "Caminatas en la selva",
-      "Carretera"
-     ]
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 23,
-     "tmax": 29.1,
-     "lluviaMm": 13.3,
-     "simbolo": "cloudy",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 19
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 23.2,
-     "tmax": 30.4,
-     "lluviaMm": 15.4,
-     "simbolo": "rain",
+     "color": "amarillo",
+     "tmin": 22.3,
+     "tmax": 30.6,
+     "lluviaMm": 22.9,
+     "simbolo": "partlycloudy_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
       "pct": 20
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia en el pronóstico: 22,9 mm",
+       "fuente": "metno",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Botes",
+        "Caminatas en la selva",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Botes",
+      "Caminatas en la selva",
+      "Carretera"
+     ]
     },
     {
-     "fecha": "2026-12-20",
-     "color": null,
-     "tmin": 23.3,
-     "tmax": 25.4,
-     "lluviaMm": 17.1,
-     "simbolo": "rain",
+     "fecha": "2026-12-19",
+     "color": "amarillo",
+     "tmin": 22.6,
+     "tmax": 29.3,
+     "lluviaMm": 20.3,
+     "simbolo": "lightrainshowers_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 31
+      "pct": 35
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia en el pronóstico: 20,3 mm",
+       "fuente": "metno",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Botes",
+        "Caminatas en la selva",
+        "Carretera"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Botes",
+      "Caminatas en la selva",
+      "Carretera"
+     ]
+    },
+    {
+     "fecha": "2026-12-20",
+     "color": "amarillo",
+     "tmin": 23.2,
+     "tmax": 27.1,
+     "lluviaMm": 15.2,
+     "simbolo": "cloudy",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 57
+     },
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Lluvia de 20 mm o más: 57 % de probabilidad",
+       "fuente": "ecmwf",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Botes",
+        "Caminatas en la selva",
+        "Carretera"
+       ]
+      }
+     ],
+     "informativos": [],
+     "afecta": [
+      "Botes",
+      "Caminatas en la selva",
+      "Carretera"
+     ]
+    },
+    {
+     "fecha": "2026-12-21",
+     "color": null,
+     "tmin": 22.8,
+     "tmax": 30.2,
+     "lluviaMm": 32.8,
+     "simbolo": "heavyrainshowers_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 21
      },
      "motivos": [],
      "informativos": [],
      "afecta": []
     },
     {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-22",
      "color": null,
-     "tmin": 22.9,
-     "tmax": 30.4,
-     "lluviaMm": 21,
-     "simbolo": "rainshowers_day",
+     "tmin": 22.5,
+     "tmax": 30.6,
+     "lluviaMm": 9.9,
+     "simbolo": "fair_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 13
+      "pct": 15
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 23.2,
+     "tmax": 29.3,
+     "lluviaMm": 6.9,
+     "simbolo": "rain",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 14
      },
      "motivos": [],
      "informativos": [],
@@ -3957,60 +3647,16 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-17",
      "color": "verde",
-     "tmin": 25.6,
+     "tmin": 25.1,
      "tmax": 28.6,
-     "lluviaMm": 9,
+     "lluviaMm": 8.9,
      "simbolo": "heavyrain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 6
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "amarillo",
-     "tmin": 25,
-     "tmax": 29.2,
-     "lluviaMm": 5.7,
-     "simbolo": "rain",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 12
-     },
-     "motivos": [
-      {
-       "color": "amarillo",
-       "texto": "Niebla prevista en el aeropuerto, de 3:00 a 7:00",
-       "fuente": "aviacion",
-       "fenomeno": "aeropuerto",
-       "afecta": [
-        "Vuelos"
-       ]
-      }
-     ],
-     "informativos": [],
-     "afecta": [
-      "Vuelos"
-     ]
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "verde",
-     "tmin": 25.1,
-     "tmax": 29.5,
-     "lluviaMm": 8.4,
-     "simbolo": "rain",
-     "probLluvia": 100,
-     "probLimite": {
-      "mm": 20,
-      "pct": 3
+      "pct": 14
      },
      "motivos": [],
      "informativos": [],
@@ -4018,15 +3664,15 @@
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 25.3,
-     "tmax": 30.6,
-     "lluviaMm": 4.5,
-     "simbolo": "rain",
-     "probLluvia": 100,
+     "color": "verde",
+     "tmin": 24.8,
+     "tmax": 31.5,
+     "lluviaMm": 1.4,
+     "simbolo": "lightrainshowers_day",
+     "probLluvia": 92,
      "probLimite": {
       "mm": 20,
-      "pct": 6
+      "pct": 0
      },
      "motivos": [],
      "informativos": [],
@@ -4034,15 +3680,15 @@
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 25.4,
-     "tmax": 28.4,
-     "lluviaMm": 12.3,
-     "simbolo": "rain",
+     "color": "verde",
+     "tmin": 24.8,
+     "tmax": 32.7,
+     "lluviaMm": 15.5,
+     "simbolo": "heavyrain",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 19
+      "pct": 16
      },
      "motivos": [],
      "informativos": [],
@@ -4051,9 +3697,9 @@
     {
      "fecha": "2026-12-20",
      "color": null,
-     "tmin": 24.6,
-     "tmax": 32.3,
-     "lluviaMm": 21,
+     "tmin": 24.7,
+     "tmax": 31.9,
+     "lluviaMm": 36.8,
      "simbolo": "heavyrain",
      "probLluvia": 100,
      "probLimite": {
@@ -4067,14 +3713,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 24.7,
-     "tmax": 30.6,
-     "lluviaMm": 16.6,
+     "tmin": 24.3,
+     "tmax": 30.4,
+     "lluviaMm": 18.1,
      "simbolo": "heavyrain",
-     "probLluvia": 98,
+     "probLluvia": 100,
      "probLimite": {
       "mm": 20,
       "pct": 14
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 24.3,
+     "tmax": 28.6,
+     "lluviaMm": 10.6,
+     "simbolo": "rain",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 5
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 24.5,
+     "tmax": 29.9,
+     "lluviaMm": 2.2,
+     "simbolo": "lightrain",
+     "probLluvia": 92,
+     "probLimite": {
+      "mm": 20,
+      "pct": 3
      },
      "motivos": [],
      "informativos": [],
@@ -4092,85 +3770,77 @@
    "nota": null,
    "dias": [
     {
-     "fecha": "2026-12-15",
-     "color": "verde",
+     "fecha": "2026-12-17",
+     "color": "amarillo",
      "tmin": 25.2,
-     "tmax": 31.8,
-     "lluviaMm": 1,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 86,
+     "tmax": 32,
+     "lluviaMm": 0.3,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 82,
      "probLimite": {
       "mm": 20,
       "pct": 0
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Aviso amarillo del SENAMHI por calor (N.° 514)",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 521)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
       }
      ],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-16",
-     "color": "verde",
-     "tmin": 23.2,
-     "tmax": 32.2,
-     "lluviaMm": 3.1,
-     "simbolo": "lightrainshowers_day",
-     "probLluvia": 96,
-     "probLimite": {
-      "mm": 20,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
-    },
-    {
-     "fecha": "2026-12-17",
-     "color": "verde",
-     "tmin": 22.7,
-     "tmax": 32,
-     "lluviaMm": 0.2,
-     "simbolo": "partlycloudy_day",
-     "probLluvia": 71,
-     "probLimite": {
-      "mm": 20,
-      "pct": 0
-     },
-     "motivos": [],
-     "informativos": [],
-     "afecta": []
+     "informativos": [
+      {
+       "texto": "Sismo de magnitud 4,5 a 226 km",
+       "fuente": "igp"
+      }
+     ],
+     "afecta": [
+      "Recorridos al aire libre"
+     ]
     },
     {
      "fecha": "2026-12-18",
-     "color": null,
-     "tmin": 24.8,
-     "tmax": 31.4,
+     "color": "amarillo",
+     "tmin": 23.5,
+     "tmax": 32.6,
      "lluviaMm": 0.8,
      "simbolo": "partlycloudy_day",
-     "probLluvia": 91,
+     "probLluvia": 70,
      "probLimite": {
       "mm": 20,
-      "pct": 2
+      "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 521)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre"
+     ]
     },
     {
      "fecha": "2026-12-19",
-     "color": null,
-     "tmin": 25,
-     "tmax": 28.6,
-     "lluviaMm": 3.1,
-     "simbolo": "partlycloudy_day",
+     "color": "verde",
+     "tmin": 23.5,
+     "tmax": 32.9,
+     "lluviaMm": 5.6,
+     "simbolo": "lightrainshowers_day",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 2
+      "pct": 5
      },
      "motivos": [],
      "informativos": [],
@@ -4180,13 +3850,13 @@
      "fecha": "2026-12-20",
      "color": null,
      "tmin": 23.6,
-     "tmax": 32.2,
-     "lluviaMm": 4,
+     "tmax": 30.9,
+     "lluviaMm": 4.1,
      "simbolo": "cloudy",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 11
+      "pct": 16
      },
      "motivos": [],
      "informativos": [],
@@ -4195,14 +3865,46 @@
     {
      "fecha": "2026-12-21",
      "color": null,
-     "tmin": 23.3,
-     "tmax": 30.2,
-     "lluviaMm": 2,
+     "tmin": 23.2,
+     "tmax": 31.4,
+     "lluviaMm": 9.3,
      "simbolo": "cloudy",
      "probLluvia": 100,
      "probLimite": {
       "mm": 20,
-      "pct": 10
+      "pct": 12
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-22",
+     "color": null,
+     "tmin": 22.2,
+     "tmax": 29.6,
+     "lluviaMm": 8,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 100,
+     "probLimite": {
+      "mm": 20,
+      "pct": 6
+     },
+     "motivos": [],
+     "informativos": [],
+     "afecta": []
+    },
+    {
+     "fecha": "2026-12-23",
+     "color": null,
+     "tmin": 23,
+     "tmax": 30.3,
+     "lluviaMm": 0.7,
+     "simbolo": "partlycloudy_day",
+     "probLluvia": 85,
+     "probLimite": {
+      "mm": 20,
+      "pct": 0
      },
      "motivos": [],
      "informativos": [],
