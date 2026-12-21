@@ -631,7 +631,7 @@ export function notaCalor(motivo) {
 
 /** Direcciones oficiales fijas, para cuando no hay datos que leer. */
 export const FUENTES_OFICIALES = [
-  { nombre: 'SENAMHI', que: 'avisos del tiempo', url: 'https://www.senamhi.gob.pe/?&p=aviso-meteorologico' },
+  { nombre: 'SENAMHI', que: 'avisos del tiempo', url: 'https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos' },
   { nombre: 'Ministerio de Transportes y Comunicaciones', que: 'carreteras, trenes, puertos y aeropuertos', url: 'https://saecoe.mtc.gob.pe/visor' },
   { nombre: 'SUTRAN', que: 'alertas viales', url: 'https://alertasviales.sutran.gob.pe/' },
   { nombre: 'Marina de Guerra del Perú', que: 'oleaje', url: 'https://www.dhn.mil.pe/portal/avisos-especiales' },

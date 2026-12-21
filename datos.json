@@ -1,6 +1,6 @@
 {
  "muestra": false,
- "generado": "2026-12-21T13:31:38-05:00",
+ "generado": "2026-12-21T13:32:35-05:00",
  "dias": [
   "2026-12-21",
   "2026-12-22",
@@ -14,10 +14,10 @@
   {
    "id": "senamhi",
    "nombre": "SENAMHI, avisos meteorológicos",
-   "url": "https://www.senamhi.gob.pe/?&p=aviso-meteorologico",
-   "estado": "falla",
-   "mensaje": "la página de avisos cambió: no se encontró la lista de avisos",
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos",
+   "estado": "ok",
+   "mensaje": null,
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "mtc",
@@ -25,7 +25,7 @@
    "url": "https://saecoe.mtc.gob.pe/visor",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "metno",
@@ -33,7 +33,7 @@
    "url": "https://www.met.no/en",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "dhn",
@@ -41,7 +41,7 @@
    "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "aviacion",
@@ -49,7 +49,7 @@
    "url": "https://aviationweather.gov/",
    "estado": "parcial",
    "mensaje": "Sin pronóstico ni reporte reciente de: aeropuerto de Nasca.",
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "igp",
@@ -57,7 +57,7 @@
    "url": "https://ultimosismo.igp.gob.pe/",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   },
   {
    "id": "ecmwf",
@@ -65,7 +65,7 @@
    "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-21T13:31:38-05:00"
+   "consultado": "2026-12-21T13:32:35-05:00"
   }
  ],
  "elNino": {
@@ -80,7 +80,118 @@
   ],
   "url": "https://enfen.imarpe.gob.pe/"
  },
- "avisos": [],
+ "avisos": [
+  {
+   "id": "senamhi-524",
+   "numero": 524,
+   "titulo": "Incremento de viento en la sierra sur",
+   "nivel": "amarillo",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "fenomeno": "viento",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29467",
+   "destinos": [
+    "puno",
+    "vinicunca"
+   ]
+  },
+  {
+   "id": "senamhi-525",
+   "numero": 525,
+   "titulo": "Incremento de temperatura diurna en la costa y sierra",
+   "nivel": "rojo",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-22",
+   "fenomeno": "calor",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29468",
+   "destinos": [
+    "lima",
+    "caral",
+    "paracas-ica",
+    "nasca",
+    "trujillo",
+    "chiclayo",
+    "mancora",
+    "arequipa",
+    "colca",
+    "puno",
+    "cusco",
+    "valle-sagrado",
+    "machu-picchu",
+    "vinicunca",
+    "huaraz",
+    "cajamarca"
+   ]
+  },
+  {
+   "id": "senamhi-526",
+   "numero": 526,
+   "titulo": "Incremento de temperatura nocturna en la costa y sierra",
+   "nivel": "rojo",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-22",
+   "fenomeno": "calor-nocturno",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29469",
+   "destinos": [
+    "lima",
+    "caral",
+    "paracas-ica",
+    "nasca",
+    "trujillo",
+    "chiclayo",
+    "mancora",
+    "huaraz",
+    "cajamarca",
+    "chachapoyas"
+   ]
+  },
+  {
+   "id": "senamhi-527",
+   "numero": 527,
+   "titulo": "Incremento de temperatura diurna en la selva",
+   "nivel": "naranja",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "fenomeno": "calor",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29470",
+   "destinos": [
+    "puerto-maldonado",
+    "manu",
+    "tarapoto"
+   ]
+  },
+  {
+   "id": "senamhi-528",
+   "numero": 528,
+   "titulo": "Lluvia en la selva",
+   "nivel": "amarillo",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "fenomeno": "lluvia",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29471",
+   "destinos": [
+    "iquitos",
+    "tarapoto"
+   ]
+  },
+  {
+   "id": "senamhi-529",
+   "numero": 529,
+   "titulo": "Precipitaciones en la costa norte y sierra",
+   "nivel": "naranja",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-23",
+   "fenomeno": "lluvia",
+   "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos/29472",
+   "destinos": [
+    "mancora",
+    "arequipa",
+    "colca",
+    "huaraz",
+    "cajamarca"
+   ]
+  }
+ ],
  "destinos": [
   {
    "id": "lima",
@@ -92,7 +203,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 24.2,
      "tmax": 29.4,
      "lluviaMm": 0,
@@ -102,18 +213,30 @@
       "mm": 1,
       "pct": 2
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos a pie"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos a pie"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 23.5,
      "tmax": 28.6,
      "lluviaMm": 0,
@@ -123,14 +246,26 @@
       "mm": 1,
       "pct": 37
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos a pie"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos a pie"
+     ]
     },
     {
      "fecha": "2026-12-23",
@@ -153,12 +288,7 @@
        "afecta": []
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -182,12 +312,7 @@
        "afecta": []
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -211,12 +336,7 @@
        "afecta": []
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -250,12 +370,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Recorridos a pie",
       "Traslados"
@@ -285,12 +400,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Recorridos a pie",
       "Traslados"
@@ -309,7 +419,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 23.8,
      "tmax": 32,
      "lluviaMm": 0.9,
@@ -319,18 +429,30 @@
       "mm": 1,
       "pct": 7
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visita al sitio arqueológico"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Visita al sitio arqueológico"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 21.6,
      "tmax": 31.1,
      "lluviaMm": 0,
@@ -340,18 +462,30 @@
       "mm": 1,
       "pct": 11
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visita al sitio arqueológico"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Visita al sitio arqueológico"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 22,
      "tmax": 32.3,
      "lluviaMm": 0.2,
@@ -362,12 +496,7 @@
       "pct": 25
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -442,12 +571,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Visita al sitio arqueológico",
       "Traslados"
@@ -466,7 +590,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 25.3,
      "tmax": 32.1,
      "lluviaMm": 0,
@@ -476,18 +600,32 @@
       "mm": 1,
       "pct": 7
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Actividades en el desierto",
+        "Visitas a viñedos"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Actividades en el desierto",
+      "Visitas a viñedos"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 24.4,
      "tmax": 31.2,
      "lluviaMm": 0,
@@ -497,14 +635,28 @@
       "mm": 1,
       "pct": 1
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Actividades en el desierto",
+        "Visitas a viñedos"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Actividades en el desierto",
+      "Visitas a viñedos"
+     ]
     },
     {
      "fecha": "2026-12-23",
@@ -529,12 +681,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Paseos en bote"
      ]
@@ -562,12 +709,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Paseos en bote"
      ]
@@ -604,12 +746,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Paseos en bote",
       "Visitas a viñedos"
@@ -647,12 +784,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Paseos en bote",
       "Visitas a viñedos"
@@ -681,12 +813,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Visitas a viñedos"
      ]
@@ -704,7 +831,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 25,
      "tmax": 34.5,
      "lluviaMm": 0,
@@ -714,18 +841,30 @@
       "mm": 1,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 22.3,
      "tmax": 34.5,
      "lluviaMm": 0,
@@ -735,18 +874,30 @@
       "mm": 1,
       "pct": 4
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 22.2,
      "tmax": 33.7,
      "lluviaMm": 0.8,
@@ -757,12 +908,7 @@
       "pct": 21
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -821,12 +967,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Sobrevuelos",
       "Traslados"
@@ -856,12 +997,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Sobrevuelos",
       "Traslados"
@@ -880,7 +1016,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 26.5,
      "tmax": 31.1,
      "lluviaMm": 0.2,
@@ -890,18 +1026,30 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visitas a sitios arqueológicos"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Visitas a sitios arqueológicos"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "amarillo",
+     "color": "naranja",
      "tmin": 25.2,
      "tmax": 30,
      "lluviaMm": 0.4,
@@ -912,6 +1060,15 @@
       "pct": 9
      },
      "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visitas a sitios arqueológicos"
+       ]
+      },
       {
        "color": "amarillo",
        "texto": "Aviso de oleaje ligero de la Marina (N.° 56-26)",
@@ -924,11 +1081,12 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
      "afecta": [
+      "Visitas a sitios arqueológicos",
       "Playa"
      ]
     },
@@ -955,12 +1113,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -988,12 +1141,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1021,12 +1169,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1054,12 +1197,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1093,7 +1231,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 26.5,
      "tmax": 30.4,
      "lluviaMm": 0,
@@ -1103,18 +1241,30 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visitas a sitios arqueológicos"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Visitas a sitios arqueológicos"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "amarillo",
+     "color": "naranja",
      "tmin": 25.8,
      "tmax": 31.1,
      "lluviaMm": 20.8,
@@ -1125,6 +1275,15 @@
       "pct": 61
      },
      "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Visitas a sitios arqueológicos"
+       ]
+      },
       {
        "color": "amarillo",
        "texto": "Aviso de oleaje ligero de la Marina (N.° 56-26)",
@@ -1147,7 +1306,7 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
@@ -1180,12 +1339,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1213,12 +1367,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1246,12 +1395,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1279,12 +1423,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa"
      ]
@@ -1318,7 +1457,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 26.3,
      "tmax": 32,
      "lluviaMm": 7.8,
@@ -1328,18 +1467,43 @@
       "mm": 10,
       "pct": 56
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Playa"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Playa",
+        "Paseos en bote",
+        "Traslados"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Playa",
+      "Paseos en bote",
+      "Traslados"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "amarillo",
+     "color": "naranja",
      "tmin": 25.9,
      "tmax": 28.1,
      "lluviaMm": 11.4,
@@ -1350,6 +1514,15 @@
       "pct": 60
      },
      "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso rojo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Playa"
+       ]
+      },
       {
        "color": "amarillo",
        "texto": "Aviso de oleaje ligero de la Marina (N.° 56-26)",
@@ -1374,7 +1547,7 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
@@ -1419,12 +1592,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa",
       "Paseos en bote",
@@ -1466,12 +1634,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa",
       "Paseos en bote",
@@ -1513,12 +1676,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa",
       "Paseos en bote",
@@ -1549,12 +1707,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Playa",
       "Paseos en bote"
@@ -1589,7 +1742,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 20,
      "tmax": 26.2,
      "lluviaMm": 0,
@@ -1599,18 +1752,25 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos a pie"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Recorridos a pie"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 17.1,
      "tmax": 25,
      "lluviaMm": 0.2,
@@ -1620,18 +1780,25 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos a pie"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Recorridos a pie"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 14.4,
      "tmax": 25,
      "lluviaMm": 3.2,
@@ -1641,14 +1808,23 @@
       "mm": 10,
       "pct": 13
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos a pie",
+        "Traslados"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Recorridos a pie",
+      "Traslados"
+     ]
     },
     {
      "fecha": "2026-12-24",
@@ -1674,12 +1850,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Recorridos a pie",
       "Traslados"
@@ -1746,7 +1917,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 10.4,
      "tmax": 23.5,
      "lluviaMm": 3,
@@ -1756,18 +1927,36 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Miradores y caminatas"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Miradores y caminatas",
+        "Carretera de altura"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Miradores y caminatas",
+      "Carretera de altura"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 7.6,
      "tmax": 22,
      "lluviaMm": 2.8,
@@ -1777,18 +1966,25 @@
       "mm": 10,
       "pct": 1
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Miradores y caminatas"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Miradores y caminatas"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "naranja",
      "tmin": 7.1,
      "tmax": 20,
      "lluviaMm": 3.2,
@@ -1798,14 +1994,23 @@
       "mm": 10,
       "pct": 10
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Miradores y caminatas",
+        "Carretera de altura"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Miradores y caminatas",
+      "Carretera de altura"
+     ]
     },
     {
      "fecha": "2026-12-24",
@@ -1897,6 +2102,24 @@
      "motivos": [
       {
        "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Navegación en el Titicaca"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
+      },
+      {
+       "color": "amarillo",
        "texto": "Carretera con tránsito restringido a 27 km",
        "fuente": "mtc",
        "fenomeno": "via",
@@ -1905,19 +2128,16 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
+      "Navegación en el Titicaca",
+      "Recorridos al aire libre",
       "Carretera"
      ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 8.7,
      "tmax": 17.7,
      "lluviaMm": 1.7,
@@ -1927,18 +2147,25 @@
       "mm": 10,
       "pct": 13
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Recorridos al aire libre"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Recorridos al aire libre"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 7.7,
      "tmax": 18.1,
      "lluviaMm": 2.2,
@@ -1949,12 +2176,7 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -2029,12 +2251,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Navegación en el Titicaca",
       "Carretera"
@@ -2062,7 +2279,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "verde",
      "tmin": 11.9,
      "tmax": 21.9,
      "lluviaMm": 0.3,
@@ -2075,7 +2292,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2083,7 +2300,7 @@
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 9.3,
      "tmax": 19.8,
      "lluviaMm": 8.2,
@@ -2096,7 +2313,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2104,7 +2321,7 @@
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 9.4,
      "tmax": 20.6,
      "lluviaMm": 4.1,
@@ -2115,12 +2332,7 @@
       "pct": 7
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -2200,7 +2412,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "verde",
      "tmin": 12.9,
      "tmax": 24.9,
      "lluviaMm": 0,
@@ -2213,7 +2425,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2221,7 +2433,7 @@
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 11.2,
      "tmax": 23.3,
      "lluviaMm": 8.8,
@@ -2234,7 +2446,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2242,7 +2454,7 @@
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 10.8,
      "tmax": 22.9,
      "lluviaMm": 3.8,
@@ -2253,12 +2465,7 @@
       "pct": 12
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -2372,7 +2579,7 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2419,7 +2626,7 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
@@ -2454,12 +2661,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Tren",
       "Buses de subida"
@@ -2559,7 +2761,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 0.7,
      "tmax": 9.9,
      "lluviaMm": 0.5,
@@ -2569,14 +2771,26 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por viento (N.° 524)",
+       "fuente": "senamhi",
+       "fenomeno": "viento",
+       "afecta": [
+        "Caminata de altura"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Caminata de altura"
+     ]
     },
     {
      "fecha": "2026-12-22",
@@ -2593,6 +2807,15 @@
      "motivos": [
       {
        "color": "amarillo",
+       "texto": "Aviso naranja del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi",
+       "fenomeno": "calor",
+       "afecta": [
+        "Caminata de altura"
+       ]
+      },
+      {
+       "color": "amarillo",
        "texto": "Lluvia en el pronóstico: 11,2 mm",
        "fuente": "metno",
        "fenomeno": "lluvia",
@@ -2602,12 +2825,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Caminata de altura",
       "Carretera"
@@ -2615,7 +2833,7 @@
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": -0.2,
      "tmax": 9.3,
      "lluviaMm": 5.5,
@@ -2626,12 +2844,7 @@
       "pct": 1
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -2711,7 +2924,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 11.5,
      "tmax": 22.7,
      "lluviaMm": 0,
@@ -2721,18 +2934,36 @@
       "mm": 10,
       "pct": 0
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi"
+      },
+      {
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 8.6,
      "tmax": 23.5,
      "lluviaMm": 1.9,
@@ -2742,18 +2973,36 @@
       "mm": 10,
       "pct": 15
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi"
+      },
+      {
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Caminatas",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "amarillo",
+     "color": "naranja",
      "tmin": 9.1,
      "tmax": 23,
      "lluviaMm": 13.1,
@@ -2765,9 +3014,9 @@
      },
      "motivos": [
       {
-       "color": "amarillo",
-       "texto": "Lluvia en el pronóstico: 13,1 mm",
-       "fuente": "metno",
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
        "fenomeno": "lluvia",
        "afecta": [
         "Caminatas",
@@ -2775,12 +3024,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Caminatas",
       "Carretera"
@@ -2810,12 +3054,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Caminatas",
       "Carretera"
@@ -2882,7 +3121,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 12.5,
      "tmax": 23.4,
      "lluviaMm": 0.6,
@@ -2892,18 +3131,36 @@
       "mm": 10,
       "pct": 4
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi"
+      },
+      {
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 8.6,
      "tmax": 24.4,
      "lluviaMm": 1,
@@ -2913,18 +3170,36 @@
       "mm": 10,
       "pct": 7
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 525)",
+       "fuente": "senamhi"
+      },
+      {
+       "texto": "Aviso naranja del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 10.5,
      "tmax": 24.1,
      "lluviaMm": 0.7,
@@ -2934,14 +3209,23 @@
       "mm": 10,
       "pct": 11
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 529)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-24",
@@ -2983,12 +3267,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Recorridos al aire libre",
       "Carretera"
@@ -3039,7 +3318,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "verde",
      "tmin": 13.8,
      "tmax": 19.9,
      "lluviaMm": 0.6,
@@ -3052,7 +3331,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
@@ -3060,7 +3339,7 @@
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 12,
      "tmax": 22.3,
      "lluviaMm": 1.1,
@@ -3073,7 +3352,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor nocturno (N.° 526)",
        "fuente": "senamhi"
       }
      ],
@@ -3081,7 +3360,7 @@
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 12.2,
      "tmax": 23.5,
      "lluviaMm": 2,
@@ -3092,12 +3371,7 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -3200,7 +3474,7 @@
      ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 527)",
        "fuente": "senamhi"
       }
      ],
@@ -3210,7 +3484,7 @@
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 23.5,
      "tmax": 32.6,
      "lluviaMm": 2.3,
@@ -3221,17 +3495,12 @@
       "pct": 2
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 23.8,
      "tmax": 32.9,
      "lluviaMm": 10.6,
@@ -3242,12 +3511,7 @@
       "pct": 2
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -3336,7 +3600,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "verde",
      "tmin": 23.3,
      "tmax": 32.9,
      "lluviaMm": 8.2,
@@ -3349,7 +3613,7 @@
      "motivos": [],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 527)",
        "fuente": "senamhi"
       }
      ],
@@ -3357,7 +3621,7 @@
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 21.8,
      "tmax": 31.4,
      "lluviaMm": 10.1,
@@ -3368,17 +3632,12 @@
       "pct": 10
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 22,
      "tmax": 31.3,
      "lluviaMm": 11.9,
@@ -3389,12 +3648,7 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -3454,12 +3708,7 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Botes",
       "Caminatas en la selva",
@@ -3495,7 +3744,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 25.2,
      "tmax": 26.9,
      "lluviaMm": 5.2,
@@ -3505,14 +3754,23 @@
       "mm": 20,
       "pct": 8
      },
-     "motivos": [],
-     "informativos": [
+     "motivos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 528)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Cruceros y botes",
+        "Caminatas en la selva"
+       ]
       }
      ],
-     "afecta": []
+     "informativos": [],
+     "afecta": [
+      "Cruceros y botes",
+      "Caminatas en la selva"
+     ]
     },
     {
      "fecha": "2026-12-22",
@@ -3537,19 +3795,14 @@
        ]
       }
      ],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; el color podría ser más alto",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": [
       "Vuelos"
      ]
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 24.8,
      "tmax": 29.6,
      "lluviaMm": 7.4,
@@ -3560,12 +3813,7 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
@@ -3645,7 +3893,7 @@
    "dias": [
     {
      "fecha": "2026-12-21",
-     "color": "gris",
+     "color": "amarillo",
      "tmin": 23,
      "tmax": 28.3,
      "lluviaMm": 1,
@@ -3655,18 +3903,32 @@
       "mm": 20,
       "pct": 26
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 528)",
+       "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [
       {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
+       "texto": "Aviso amarillo del SENAMHI por calor (N.° 527)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Recorridos al aire libre",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-22",
-     "color": "gris",
+     "color": "verde",
      "tmin": 22.1,
      "tmax": 32.3,
      "lluviaMm": 5.2,
@@ -3677,17 +3939,12 @@
       "pct": 4
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
      "fecha": "2026-12-23",
-     "color": "gris",
+     "color": "verde",
      "tmin": 22.5,
      "tmax": 31.3,
      "lluviaMm": 2.5,
@@ -3698,12 +3955,7 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [
-      {
-       "texto": "Faltan datos de SENAMHI; no se puede saber si hay riesgo",
-       "fuente": "senamhi"
-      }
-     ],
+     "informativos": [],
      "afecta": []
     },
     {
