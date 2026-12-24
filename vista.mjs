@@ -755,7 +755,8 @@ export function fraseGeneral(destinos, fecha, hoy, vigente = 'actual') {
   return `${e.corto}, ${n} de ${destinos.length} destinos ${n === 1 ? 'tiene' : 'tienen'} ${nivel}.`;
 }
 
-const CAUSA = { lluvia: 'Lluvia', calor: 'Calor', viento: 'Viento', oleaje: 'Oleaje', nieve: 'Nieve', frio: 'Frío', 'calor-nocturno': 'Calor nocturno' };
+const CAUSA = { lluvia: 'Lluvia', calor: 'Calor', viento: 'Viento', oleaje: 'Oleaje', nieve: 'Nieve', frio: 'Frío', 'calor-nocturno': 'Calor nocturno',
+  huaico: 'Huaicos', rio: 'Ríos en alerta', aeropuerto: 'Aeropuerto' };
 /** Nombre corto de la causa de un motivo. Una vía se nombra por su texto, sin la distancia. */
 function causaDe(m) {
   if (m.fenomeno === 'via') return m.texto.replace(/ a \d.*$/, '');
@@ -764,9 +765,17 @@ function causaDe(m) {
   return CAUSA[m.fenomeno] ?? 'Otro aviso';
 }
 
+const GRAVEDAD = ['rojo', 'naranja', 'amarillo'];
+
+/** Los demás peligros de un destino, además del principal, por su nombre corto y sin repetir. */
+export function otrosPeligros(dia) {
+  const [primero, ...resto] = (dia?.motivos ?? []).map(causaDe);
+  return [...new Set(resto)].filter((x) => x !== primero);
+}
+
 /**
- * Cada nivel (rojo, naranja, amarillo) con sus causas y todos los destinos que la tienen.
- * Un destino con dos causas del mismo nivel sale en las dos y se cuenta una vez. `ver` da el día de cada destino
+ * Cada nivel (rojo, naranja, amarillo) con todos los peligros de sus destinos, cada uno con su propio color:
+ * el más grave no oculta a los demás. Un destino con dos causas sale en las dos y se cuenta una vez. `ver` da el día de cada destino
  * (por ejemplo, visto desde una operación). El resto se cuenta aparte. Con datos no actuales no se agrupa nada.
  */
 export function agruparCausas(destinos, fecha, vigente, ver = diaDe) {
@@ -777,15 +786,19 @@ export function agruparCausas(destinos, fecha, vigente, ver = diaDe) {
       const causas = new Map();
       for (const { d, dia } of vistos) {
         if (colorMostrado(dia, vigente) !== nivel) continue;
-        for (const m of dia.motivos.filter((x) => x.color === nivel)) {
+        const suyas = new Set(); // de cada peligro, solo el motivo más grave del destino
+        for (const m of [...dia.motivos].sort((a, b) => GRAVEDAD.indexOf(a.color) - GRAVEDAD.indexOf(b.color))) {
           const causa = causaDe(m);
-          if (!causas.has(causa)) causas.set(causa, new Map());
-          causas.get(causa).set(d.id, d);
+          if (suyas.has(causa)) continue;
+          suyas.add(causa);
+          const clave = `${m.color}|${causa}`;
+          if (!causas.has(clave)) causas.set(clave, { causa, color: m.color, destinos: [] });
+          causas.get(clave).destinos.push(d);
         }
       }
       if (!causas.size) continue;
-      const lista = [...causas].sort((a, b) => b[1].size - a[1].size)
-        .map(([causa, ds]) => ({ causa, destinos: [...ds.values()].sort((a, b) => a.nombre.localeCompare(b.nombre, 'es')) }));
+      const lista = [...causas.values()].sort((a, b) => GRAVEDAD.indexOf(a.color) - GRAVEDAD.indexOf(b.color) || b.destinos.length - a.destinos.length);
+      for (const c of lista) c.destinos.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
       niveles.push({ nivel, cuantos: new Set(lista.flatMap((c) => c.destinos.map((d) => d.id))).size, causas: lista });
     }
   }

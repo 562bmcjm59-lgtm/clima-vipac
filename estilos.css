@@ -242,6 +242,7 @@ button { font: inherit; color: inherit; }
 .fila:hover { background: #eef4f3; }
 .fila-texto { min-width: 0; display: flex; flex-direction: column; }
 .fila-nombre { font-weight: 750; font-size: 1.0625rem; line-height: 1.2; }
+.fila-tambien { font-size: 0.8125rem; color: var(--tinta-2); }
 .fila-motivo { font-size: 0.875rem; color: var(--tinta-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fila-cifras { display: flex; flex-direction: column; align-items: flex-end; min-width: 58px; }
 .fila-max { font-size: 1.25rem; font-weight: 300; line-height: 1.1; }
@@ -584,6 +585,8 @@ body:not([data-pantalla="mapa"])[data-pantalla] :is(.mapa, .titular, .modos, .le
 .causa dt, .causa dd { display: inline; margin: 0; }
 .causa dt { color: var(--sobre-oceano); }
 .causa button { display: inline; padding: 0; background: none; border: 0; color: #ffffff; font: inherit; font-weight: 700; cursor: pointer; }
+.causas dl .senal { display: inline-block; width: 13px; height: 13px; margin-right: 5px; vertical-align: -1px; }
+.causas dl > div + div { margin-top: 2px; }
 .causa button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .mapa-color { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
 .mapa-color[hidden] { display: none; }

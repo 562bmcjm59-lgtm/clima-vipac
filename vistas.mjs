@@ -1,5 +1,5 @@
 // Vistas «Semana» y «Revisar viaje», filtro por operación y resumen para compartir.
-import { nivelDe, textoFecha, etiquetaDia, esMedioPlazo, colorMostrado, textoPrincipal, quitarNumeroAviso, diaDe } from './vista.mjs';
+import { nivelDe, textoFecha, etiquetaDia, esMedioPlazo, colorMostrado, textoPrincipal, quitarNumeroAviso, diaDe, otrosPeligros } from './vista.mjs';
 import { OPERACIONES, operacionDe, afectaOperacion, destinosDeOperacion, palabraMotivo, verDesde, peorColor } from './operaciones.mjs';
 
 const REGIONES = ['Costa', 'Sierra', 'Selva'];
@@ -43,6 +43,8 @@ export function crearVistas({ estado, el, sv, senal, $, abrirFicha, elegirDia, a
   const viaje = { salida: 0, lugares: [...EJEMPLOS[0][1]] }; // un lugar por cada día
   const color = (dia) => (dia ? colorMostrado(dia, estado.vigente) : null);
   const diaCorto = (f) => { const e = etiquetaDia(f, estado.hoy); return `${e.corto === 'Hoy' || e.corto === 'Mañana' ? e.corto : e.corto.slice(0, 3)} ${e.numero}`; };
+  /** «. También: lluvia, huaicos»: los demás peligros del destino ese día. */
+  const tambien = (dia) => { const o = estado.vigente === 'actual' ? otrosPeligros(dia) : []; return o.length ? `. También: ${o.join(', ').toLowerCase()}` : ''; };
   const diaSemana = (f) => { if (f === estado.hoy) return diaCorto(f); const t = textoFecha(f); return `${t[0].toUpperCase()}${t.slice(1, 3)} ${etiquetaDia(f, estado.hoy).numero}`; };
   const icono = (o) => sv('svg', { viewBox: '0 0 40 40', class: 'op-icono', 'aria-hidden': 'true' }, sv('path', { d: o.icono }));
 
@@ -82,8 +84,8 @@ export function crearVistas({ estado, el, sv, senal, $, abrirFicha, elegirDia, a
           const apagado = estado.operacion && !afectaOperacion(dia, estado.operacion);
           const elegido = estado.vista === 'ficha' && estado.elegido === d.id && estado.dia === i;
           const b = el('button', { type: 'button', class: `celda celda-${c ?? 'ninguno'}${apagado ? ' apagada' : ''}`, 'aria-pressed': String(elegido),
-            'aria-label': `${d.nombre}, ${textoFecha(f)}: ${nivelDe(c).palabra}. ${textoPrincipal(dia, c, { vigente: estado.vigente, esHoy: f === estado.hoy })}` },
-          senal(c, 8), el('span', { class: 'celda-texto', text: ['rojo', 'naranja', 'amarillo'].includes(c) ? palabraMotivo(dia.motivos[0]) : '' }));
+            'aria-label': `${d.nombre}, ${textoFecha(f)}: ${nivelDe(c).palabra}. ${textoPrincipal(dia, c, { vigente: estado.vigente, esHoy: f === estado.hoy })}${tambien(dia)}` },
+          senal(c, 8), el('span', { class: 'celda-texto', text: ['rojo', 'naranja', 'amarillo'].includes(c) ? palabraMotivo(dia.motivos[0]) + (otrosPeligros(dia).length ? ` +${otrosPeligros(dia).length}` : '') : '' }));
           b.addEventListener('click', () => { elegirDia(i); abrirFicha(d.id, true); pintarSemana(); });
           return el('td', {}, b);
         })));
@@ -121,7 +123,7 @@ export function crearVistas({ estado, el, sv, senal, $, abrirFicha, elegirDia, a
       sel.value = x.destino.id;
       sel.addEventListener('change', () => cambiar(() => { viaje.lugares[i] = sel.value; }));
       const texto = x.fecha ? quitarNumeroAviso(textoPrincipal(x.dia, c, { vigente: estado.vigente, esHoy: x.fecha === estado.hoy })) : 'Fuera de los 7 días del pronóstico';
-      const que = el('button', { type: 'button', class: 'viaje-que', disabled: !x.fecha }, el('span', { class: 'viaje-motivo', text: texto }),
+      const que = el('button', { type: 'button', class: 'viaje-que', disabled: !x.fecha }, el('span', { class: 'viaje-motivo', text: texto + (x.fecha ? tambien(x.dia) : '') }),
         x.dia?.afecta?.length ? el('span', { class: 'viaje-afecta', text: `Puede afectar: ${x.dia.afecta.join(', ').toLowerCase()}` }) : null);
       if (x.fecha) que.addEventListener('click', () => { elegirDia(estado.dias.indexOf(x.fecha)); abrirFicha(x.destino.id, true); });
       const quitar = el('button', { type: 'button', class: 'viaje-quitar', 'aria-label': `Quitar el día ${i + 1}, ${x.destino.nombre}`, disabled: lista.length === 1, text: 'Quitar' });
@@ -157,7 +159,7 @@ export function crearVistas({ estado, el, sv, senal, $, abrirFicha, elegirDia, a
     for (const [k, t] of [['rojo', 'Riesgo muy alto'], ['naranja', 'Riesgo alto'], ['amarillo', 'Atención']]) {
       const ds = estado.datos.destinos.filter((d) => color(diaDe(d, f)) === k);
       if (!ds.length) continue;
-      l.push(`${t}:`, ...ds.map((d) => `- ${d.nombre}: ${quitarNumeroAviso(diaDe(d, f).motivos[0].texto)}`), '');
+      l.push(`${t}:`, ...ds.map((d) => `- ${d.nombre}: ${quitarNumeroAviso(diaDe(d, f).motivos[0].texto)}${tambien(diaDe(d, f))}`), '');
     }
     const ops = OPERACIONES.map((o) => [o.nombre, destinosDeOperacion(estado.datos.destinos, f, o.id)]).filter(([, ds]) => ds.length);
     if (ops.length) l.push('Operaciones que pueden verse afectadas:', ...ops.map(([nombre, ds]) => `- ${nombre}: ${ds.map((d) => d.nombre).join(', ')}`), '');

@@ -2,7 +2,7 @@
 import {
   NIVELES, diaLima, textoFecha, etiquetaDia, proyectar, caminoSvg, colorMostrado, nivelDe,
   diaDe, ordenarDestinos, contarColores, validarDatos, enlaceSeguro, separar, textoSimbolo,
-  leerZona, guardarZona, trazoForma, cajaRecuadro, etiquetaMapa, fraseGeneral, agruparCausas,
+  leerZona, guardarZona, trazoForma, cajaRecuadro, etiquetaMapa, fraseGeneral, agruparCausas, otrosPeligros,
   gotasLluvia, encuadrar, escalonar,
   quitarNumeroAviso, fuentesParaTitular, animacionActiva, estadoDatos, decidirRecarga, textoVias,
   textoPrincipal as textoPrincipalPuro, notaCalor, FUENTES_OFICIALES,
@@ -338,14 +338,16 @@ function pintarCausas() {
   const { niveles, resto } = agruparCausas(estado.datos.destinos, fecha(), estado.vigente, visto);
   for (const { nivel, cuantos, causas } of niveles) {
     const dl = el('dl', {});
-    for (const { causa, destinos } of causas) {
+    for (const { causa, color, destinos } of causas) {
       const dd = el('dd', {});
       destinos.forEach((d, i, l) => {
         const b = el('button', { type: 'button', text: d.nombre });
         b.addEventListener('click', () => abrirFicha(d.id, true));
         dd.append(i ? (i === l.length - 1 ? (/^i/i.test(d.nombre) ? ' e ' : ' y ') : ', ') : '', b);
       });
-      dl.append(el('div', {}, el('dt', { text: `${causa}: ` }), dd));
+      // Un peligro de menor nivel que el del grupo lo dice también con palabras.
+      const menor = color === nivel ? '' : ` (${ETIQUETA_NIVEL[color].toLowerCase()})`;
+      dl.append(el('div', {}, senal(color, 5), el('dt', { text: `${causa}${menor}: ` }), dd));
     }
     const titulo = el('h2', { text: `${ETIQUETA_NIVEL[nivel]}: ${cuantos} ${cuantos === 1 ? 'destino' : 'destinos'}` });
     // Atención va plegada: lo más grave queda siempre a la vista.
@@ -634,7 +636,7 @@ function actualizarCapa(animar) {
     m.visual.classList.toggle('atenuado', Boolean(fuera));
     m.visual.classList.toggle('elegido', estado.elegido === m.d.id);
     m.g.classList.toggle('elegido', estado.elegido === m.d.id);
-    const motivo = dia?.motivos?.[0]?.texto;
+    const motivo = [dia?.motivos?.[0]?.texto, tambien(dia)].filter(Boolean).join('. ');
     let extra = null;
     if (estado.vigente === 'actual' && modo === 'lluvia') {
       const c = cifraLluviaLista(dia, esMedioPlazo(f, estado.hoy));
@@ -925,16 +927,23 @@ function pintarLista() {
   if (otros.length) panel.append(el('div', { class: 'grupo' }, enZona.length ? el('h3', { text: 'Otros destinos' }) : null, filas(otros, f)));
 }
 
+/** «También: lluvia, huaicos»: los demás peligros del destino. */
+function tambien(dia) {
+  const o = estado.vigente === 'actual' ? otrosPeligros(dia) : [];
+  return o.length ? `También: ${o.join(', ').toLowerCase()}` : '';
+}
+
 function filas(destinos, f) {
   const ul = el('ul', { class: 'filas' });
   for (const d of destinos) {
     const dia = visto(d, f);
     const color = colorMostrado(dia, estado.vigente);
     const ll = cifraLluviaLista(dia, esMedioPlazo(f, estado.hoy));
-    const b = el('button', { type: 'button', class: 'fila', 'aria-label': `${d.nombre}: ${nivelDe(color).palabra}. ${textoPrincipal(dia, color)}${ll ? `. ${ll.largo}` : ''}` },
+    const b = el('button', { type: 'button', class: 'fila', 'aria-label': `${d.nombre}: ${nivelDe(color).palabra}. ${textoPrincipal(dia, color)}${tambien(dia) ? `. ${tambien(dia)}` : ''}${ll ? `. ${ll.largo}` : ''}` },
       senal(color, 12),
       el('span', { class: 'fila-texto' }, el('span', { class: 'fila-nombre', text: d.nombre }),
-        el('span', { class: 'fila-motivo', text: quitarNumeroAviso(textoPrincipal(dia, color)) })),
+        el('span', { class: 'fila-motivo', text: quitarNumeroAviso(textoPrincipal(dia, color)) }),
+        tambien(dia) ? el('span', { class: 'fila-tambien', text: tambien(dia) }) : null),
       el('span', { class: 'fila-cifras', 'aria-hidden': 'true' },
         el('span', { class: 'fila-max', text: Number.isFinite(dia?.tmax) ? `${Math.round(dia.tmax)}°` : '' }),
         el('span', { class: `fila-lluvia${ll && esMedioPlazo(f, estado.hoy) ? ' fila-prob' : ''}`, text: ll ? ll.texto : '' })));

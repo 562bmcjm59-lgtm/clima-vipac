@@ -1,6 +1,6 @@
 {
  "muestra": false,
- "generado": "2026-12-24T14:17:35-05:00",
+ "generado": "2026-12-24T14:32:24-05:00",
  "dias": [
   "2026-12-24",
   "2026-12-25",
@@ -17,7 +17,7 @@
    "url": "https://observatorio.senamhi.gob.pe/gestion-riesgo-desastres/avisos-meteorologicos",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "mtc",
@@ -25,7 +25,7 @@
    "url": "https://saecoe.mtc.gob.pe/visor",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "metno",
@@ -33,7 +33,7 @@
    "url": "https://www.met.no/en",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "dhn",
@@ -41,7 +41,7 @@
    "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "aviacion",
@@ -49,7 +49,7 @@
    "url": "https://aviationweather.gov/",
    "estado": "parcial",
    "mensaje": "Sin pronóstico ni reporte reciente de: aeropuerto de Nasca.",
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "igp",
@@ -57,7 +57,31 @@
    "url": "https://ultimosismo.igp.gob.pe/",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
+  },
+  {
+   "id": "huaicos",
+   "nombre": "SENAMHI, posible activación de quebradas (huaicos)",
+   "url": "https://observatorio.senamhi.gob.pe/avisos/activacion-quebradas",
+   "estado": "ok",
+   "mensaje": null,
+   "consultado": "2026-12-24T14:32:24-05:00"
+  },
+  {
+   "id": "lluvia24",
+   "nombre": "SENAMHI, lluvias intensas a 24 horas",
+   "url": "https://observatorio.senamhi.gob.pe/avisos/aviso-lluvias-intensas-24h",
+   "estado": "ok",
+   "mensaje": null,
+   "consultado": "2026-12-24T14:32:24-05:00"
+  },
+  {
+   "id": "rios",
+   "nombre": "SENAMHI, avisos hidrológicos (ríos)",
+   "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos",
+   "estado": "ok",
+   "mensaje": null,
+   "consultado": "2026-12-24T14:32:24-05:00"
   },
   {
    "id": "ecmwf",
@@ -65,7 +89,7 @@
    "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
    "estado": "ok",
    "mensaje": null,
-   "consultado": "2026-12-24T14:17:35-05:00"
+   "consultado": "2026-12-24T14:32:24-05:00"
   }
  ],
  "elNino": {
@@ -215,6 +239,16 @@
       },
       {
        "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos a pie",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "naranja",
        "texto": "Aviso de oleaje fuerte de la Marina (N.° 56-26)",
        "fuente": "dhn",
        "fenomeno": "oleaje",
@@ -225,6 +259,16 @@
        "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 532)",
        "fuente": "senamhi",
        "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos a pie",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso naranja del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
        "afecta": [
         "Recorridos a pie",
         "Traslados"
@@ -482,6 +526,16 @@
        "afecta": [
         "Visita al sitio arqueológico"
        ]
+      },
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visita al sitio arqueológico",
+        "Traslados"
+       ]
       }
      ],
      "informativos": [
@@ -491,7 +545,8 @@
       }
      ],
      "afecta": [
-      "Visita al sitio arqueológico"
+      "Visita al sitio arqueológico",
+      "Traslados"
      ]
     },
     {
@@ -754,6 +809,25 @@
         "Paseos en bote",
         "Actividades en el desierto"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso rojo del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Visitas a viñedos",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a viñedos"
+       ]
       }
      ],
      "informativos": [
@@ -765,7 +839,8 @@
      "afecta": [
       "Paseos en bote",
       "Actividades en el desierto",
-      "Visitas a viñedos"
+      "Visitas a viñedos",
+      "Traslados"
      ]
     },
     {
@@ -1007,6 +1082,16 @@
        "afecta": [
         "Recorridos al aire libre"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Sobrevuelos",
+        "Traslados"
+       ]
       }
      ],
      "informativos": [
@@ -1016,7 +1101,9 @@
       }
      ],
      "afecta": [
-      "Recorridos al aire libre"
+      "Sobrevuelos",
+      "Recorridos al aire libre",
+      "Traslados"
      ]
     },
     {
@@ -1235,6 +1322,16 @@
        "color": "amarillo",
        "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 533)",
        "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
        "fenomeno": "lluvia",
        "afecta": [
         "Visitas a sitios arqueológicos",
@@ -1478,6 +1575,16 @@
       },
       {
        "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "naranja",
        "texto": "Aviso de oleaje fuerte de la Marina (N.° 56-26)",
        "fuente": "dhn",
        "fenomeno": "oleaje",
@@ -1490,6 +1597,16 @@
        "texto": "Aviso amarillo del SENAMHI por lluvia (N.° 533)",
        "fuente": "senamhi",
        "fenomeno": "lluvia",
+       "afecta": [
+        "Visitas a sitios arqueológicos",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso rojo del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
        "afecta": [
         "Visitas a sitios arqueológicos",
         "Traslados"
@@ -1717,7 +1834,7 @@
    "dias": [
     {
      "fecha": "2026-12-24",
-     "color": "naranja",
+     "color": "rojo",
      "tmin": 26.1,
      "tmax": 29.9,
      "lluviaMm": 28.4,
@@ -1728,6 +1845,28 @@
       "pct": 84
      },
      "motivos": [
+      {
+       "color": "rojo",
+       "texto": "Aviso rojo del SENAMHI por huaicos (activación de quebradas)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Playa",
+        "Paseos en bote",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "rojo",
+       "texto": "Aviso rojo del SENAMHI por lluvia intensa en 24 horas; puede producir inundaciones",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Playa",
+        "Paseos en bote",
+        "Traslados"
+       ]
+      },
       {
        "color": "naranja",
        "texto": "Aviso rojo del SENAMHI por calor (N.° 530)",
@@ -1772,6 +1911,10 @@
       {
        "texto": "Aviso rojo del SENAMHI por calor nocturno (N.° 531)",
        "fuente": "senamhi"
+      },
+      {
+       "texto": "Aviso naranja del SENAMHI por el río Chira, a 86 km",
+       "fuente": "rios"
       }
      ],
      "afecta": [
@@ -1999,6 +2142,26 @@
        "afecta": [
         "Recorridos a pie"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso amarillo del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Recorridos a pie",
+        "Traslados"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos a pie",
+        "Traslados"
+       ]
       }
      ],
      "informativos": [
@@ -2181,12 +2344,32 @@
        ]
       },
       {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Miradores y caminatas",
+        "Carretera de altura"
+       ]
+      },
+      {
        "color": "amarillo",
        "texto": "Aviso naranja del SENAMHI por calor (N.° 530)",
        "fuente": "senamhi",
        "fenomeno": "calor",
        "afecta": [
         "Miradores y caminatas"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso rojo del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Miradores y caminatas",
+        "Carretera de altura"
        ]
       }
      ],
@@ -2568,7 +2751,7 @@
    "dias": [
     {
      "fecha": "2026-12-24",
-     "color": "verde",
+     "color": "amarillo",
      "tmin": 11.3,
      "tmax": 21.1,
      "lluviaMm": 5,
@@ -2578,14 +2761,26 @@
       "mm": 10,
       "pct": 8
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "amarillo",
+       "texto": "Tormenta en el aeropuerto ahora",
+       "fuente": "aviacion",
+       "fenomeno": "aeropuerto",
+       "afecta": [
+        "Vuelos"
+       ]
+      }
+     ],
      "informativos": [
       {
        "texto": "Aviso amarillo del SENAMHI por calor (N.° 530)",
        "fuente": "senamhi"
       }
      ],
-     "afecta": []
+     "afecta": [
+      "Vuelos"
+     ]
     },
     {
      "fecha": "2026-12-25",
@@ -3145,6 +3340,16 @@
         "Caminata de altura",
         "Carretera"
        ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminata de altura",
+        "Carretera"
+       ]
       }
      ],
      "informativos": [
@@ -3306,9 +3511,9 @@
     {
      "fecha": "2026-12-24",
      "color": "naranja",
-     "tmin": 13.2,
-     "tmax": 22.3,
-     "lluviaMm": 5.4,
+     "tmin": 12.7,
+     "tmax": 17.8,
+     "lluviaMm": 6.5,
      "simbolo": "rain",
      "probLluvia": 100,
      "probLimite": {
@@ -3320,6 +3525,26 @@
        "color": "naranja",
        "texto": "Aviso naranja del SENAMHI por lluvia (N.° 533)",
        "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      },
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por huaicos (activación de quebradas)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Caminatas",
+        "Carretera"
+       ]
+      },
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
        "fenomeno": "lluvia",
        "afecta": [
         "Caminatas",
@@ -3345,10 +3570,10 @@
     {
      "fecha": "2026-12-25",
      "color": "amarillo",
-     "tmin": 12,
-     "tmax": 20.4,
-     "lluviaMm": 2.3,
-     "simbolo": "lightrainshowers_day",
+     "tmin": 11.5,
+     "tmax": 21.6,
+     "lluviaMm": 5.1,
+     "simbolo": "rainshowers_day",
      "probLluvia": 84,
      "probLimite": {
       "mm": 10,
@@ -3384,9 +3609,9 @@
     {
      "fecha": "2026-12-26",
      "color": "verde",
-     "tmin": 10.8,
-     "tmax": 21.5,
-     "lluviaMm": 1.6,
+     "tmin": 10.6,
+     "tmax": 21.4,
+     "lluviaMm": 1.3,
      "simbolo": "lightrainshowers_day",
      "probLluvia": 46,
      "probLimite": {
@@ -3409,7 +3634,7 @@
     {
      "fecha": "2026-12-27",
      "color": null,
-     "tmin": 10.1,
+     "tmin": 9.2,
      "tmax": 21.7,
      "lluviaMm": 1.6,
      "simbolo": "lightrain",
@@ -3526,6 +3751,16 @@
        "color": "naranja",
        "texto": "Aviso naranja del SENAMHI por lluvia (N.° 533)",
        "fuente": "senamhi",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Recorridos al aire libre",
+        "Carretera"
+       ]
+      },
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
        "fenomeno": "lluvia",
        "afecta": [
         "Recorridos al aire libre",
@@ -3918,6 +4153,16 @@
      "motivos": [
       {
        "color": "amarillo",
+       "texto": "Aviso amarillo del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Botes a los albergues",
+        "Caminatas en la selva"
+       ]
+      },
+      {
+       "color": "amarillo",
        "texto": "Tormenta en el aeropuerto ahora",
        "fuente": "aviacion",
        "fenomeno": "aeropuerto",
@@ -3937,6 +4182,8 @@
      ],
      "informativos": [],
      "afecta": [
+      "Botes a los albergues",
+      "Caminatas en la selva",
       "Traslados",
       "Vuelos"
      ]
@@ -4059,7 +4306,7 @@
    "dias": [
     {
      "fecha": "2026-12-24",
-     "color": "verde",
+     "color": "naranja",
      "tmin": 23.2,
      "tmax": 31.6,
      "lluviaMm": 11.1,
@@ -4069,9 +4316,36 @@
       "mm": 20,
       "pct": 6
      },
-     "motivos": [],
+     "motivos": [
+      {
+       "color": "naranja",
+       "texto": "Aviso naranja del SENAMHI por lluvia intensa en 24 horas",
+       "fuente": "lluvia24",
+       "fenomeno": "lluvia",
+       "afecta": [
+        "Botes",
+        "Caminatas en la selva",
+        "Carretera"
+       ]
+      },
+      {
+       "color": "amarillo",
+       "texto": "Huaicos posibles en otros distritos de la provincia (aviso amarillo del SENAMHI)",
+       "fuente": "huaicos",
+       "fenomeno": "huaico",
+       "afecta": [
+        "Botes",
+        "Caminatas en la selva",
+        "Carretera"
+       ]
+      }
+     ],
      "informativos": [],
-     "afecta": []
+     "afecta": [
+      "Botes",
+      "Caminatas en la selva",
+      "Carretera"
+     ]
     },
     {
      "fecha": "2026-12-25",
@@ -4241,7 +4515,12 @@
       "pct": 0
      },
      "motivos": [],
-     "informativos": [],
+     "informativos": [
+      {
+       "texto": "Aviso amarillo del SENAMHI por el río Nanay, a 52 km",
+       "fuente": "rios"
+      }
+     ],
      "afecta": []
     },
     {

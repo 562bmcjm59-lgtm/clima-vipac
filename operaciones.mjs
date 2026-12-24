@@ -20,7 +20,7 @@ export function destinosDeOperacion(destinos, fecha, id) {
   return destinos.filter((d) => afectaOperacion(d.dias.find((x) => x.fecha === fecha), id));
 }
 const PALABRA = { lluvia: 'Lluvia', calor: 'Calor', viento: 'Viento', oleaje: 'Oleaje', nieve: 'Nieve', frio: 'Frío',
-  aeropuerto: 'Aeropuerto', niebla: 'Niebla', tormenta: 'Tormenta', puerto: 'Puerto' };
+  huaico: 'Huaicos', rio: 'Río', aeropuerto: 'Aeropuerto', niebla: 'Niebla', tormenta: 'Tormenta', puerto: 'Puerto' };
 /** Palabra corta del motivo principal, para la tabla de la semana. */
 export function palabraMotivo(motivo) {
   if (!motivo) return '';
